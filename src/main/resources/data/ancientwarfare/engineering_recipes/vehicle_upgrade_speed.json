@@ -1,0 +1,19 @@
+{
+  "key": {
+    "B": {
+      "item": "ancientwarfare:iron_bearings"
+    },
+    "S": {
+      "item": "ancientwarfare:mobility_unit"
+    }
+  },
+  "pattern": [
+    "BBB",
+    "BSB",
+    "BBB"
+  ],
+  "required_research": "the_wheel",
+  "result": {
+    "item": "ancientwarfare:vehicle_upgrade_speed"
+  }
+}

@@ -1,0 +1,19 @@
+﻿{
+    "key":  {
+                "S":  {
+                          "item":  "minecraft:stick"
+                      },
+                "M":  {
+                          "tag":  "forge:ingots/gold"
+                      }
+            },
+    "pattern":  [
+                    "  M",
+                    " S ",
+                    "S  "
+                ],
+    "required_research":  "leadership",
+    "result":  {
+                   "item":  "ancientwarfare:golden_spear"
+               }
+}

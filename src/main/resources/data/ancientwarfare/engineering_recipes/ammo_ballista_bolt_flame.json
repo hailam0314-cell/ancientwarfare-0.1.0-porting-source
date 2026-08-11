@@ -1,0 +1,23 @@
+{
+  "key": {
+    "F": {
+      "item": "ancientwarfare:flame_charge"
+    },
+    "B": {
+      "item": "ancientwarfare:ammo_ballista_bolt"
+    },
+    "W": {
+      "item": "ancientwarfare:treated_wood"
+    }
+  },
+  "pattern": [
+    " F ",
+    " B ",
+    " W "
+  ],
+  "required_research": "explosives",
+  "result": {
+    "item": "ancientwarfare:ammo_ballista_bolt_flame",
+    "count": 4
+  }
+}

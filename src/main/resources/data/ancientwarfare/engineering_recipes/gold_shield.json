@@ -1,0 +1,19 @@
+﻿{
+    "key":  {
+                "M":  {
+                          "tag":  "forge:ingots/gold"
+                      },
+                "H":  {
+                          "tag":  "forge:ingots/iron"
+                      }
+            },
+    "pattern":  [
+                    "MHM",
+                    "MMM",
+                    " M "
+                ],
+    "required_research":  "leadership",
+    "result":  {
+                   "item":  "ancientwarfare:gold_shield"
+               }
+}

@@ -1,0 +1,23 @@
+{
+  "key": {
+    "S": {
+      "item": "minecraft:sand"
+    },
+    "G": {
+      "item": "minecraft:gunpowder"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "SGS",
+    "GRG",
+    "SGS"
+  ],
+  "required_research": "gunpowder",
+  "result": {
+    "item": "ancientwarfare:explosive_charge",
+    "count": 4
+  }
+}

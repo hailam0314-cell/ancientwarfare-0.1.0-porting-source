@@ -1,0 +1,22 @@
+{
+    "key":  {
+                "D":  {
+                          "item":  "minecraft:diamond"
+                      },
+                "S":  {
+                          "item":  "ancientwarfare:steel_ingot"
+                      },
+                "B":  {
+                          "item":  "ancientwarfare:steel_bearings"
+                      }
+            },
+    "pattern":  [
+                    "DDD",
+                    "BSB",
+                    "DDD"
+                ],
+    "required_research":  "mass_production",
+    "result":  {
+                   "item":  "ancientwarfare:flywheel_storage_heavy"
+               }
+}

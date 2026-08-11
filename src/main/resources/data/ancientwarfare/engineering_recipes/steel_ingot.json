@@ -1,0 +1,19 @@
+{
+    "key":  {
+                "C":  {
+                          "item":  "minecraft:coal"
+                      },
+                "I":  {
+                          "tag":  "forge:ingots/iron"
+                      }
+            },
+    "pattern":  [
+                    "C  ",
+                    "I  ",
+                    "   "
+                ],
+    "required_research":  "refining",
+    "result":  {
+                   "item":  "ancientwarfare:steel_ingot"
+               }
+}

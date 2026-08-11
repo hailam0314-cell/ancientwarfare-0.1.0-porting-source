@@ -1,0 +1,82 @@
+{
+    "pools":  [
+                  {
+                      "name":  "main",
+                      "rolls":  {
+                                    "min":  3,
+                                    "max":  4,
+                                    "type":  "minecraft:uniform"
+                                },
+                      "entries":  [
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:water_bucket",
+                                          "weight":  3,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  3,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:sugar",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  6,
+                                                                              "max":  24,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:sugar_cane",
+                                          "weight":  6,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  18,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:iron_hoe",
+                                          "weight":  2,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  3,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  10,
+                                                                               "max":  30,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      }
+                                  ]
+                  }
+              ]
+}

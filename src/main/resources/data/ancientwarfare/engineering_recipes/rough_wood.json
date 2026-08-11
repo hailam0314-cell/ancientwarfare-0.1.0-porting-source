@@ -1,0 +1,17 @@
+{
+  "key": {
+    "W": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "WWW",
+    "W W",
+    "WWW"
+  ],
+  "required_research": "the_wheel",
+  "result": {
+    "item": "ancientwarfare:rough_wood",
+    "count": 4
+  }
+}

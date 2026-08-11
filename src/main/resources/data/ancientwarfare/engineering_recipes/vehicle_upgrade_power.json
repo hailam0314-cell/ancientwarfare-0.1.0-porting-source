@@ -1,0 +1,22 @@
+{
+  "key": {
+    "G": {
+      "item": "minecraft:gunpowder"
+    },
+    "P": {
+      "item": "ancientwarfare:powder_case"
+    },
+    "M": {
+      "item": "ancientwarfare:minor_alloy"
+    }
+  },
+  "pattern": [
+    "GPG",
+    "PMP",
+    "GPG"
+  ],
+  "required_research": "gunpowder",
+  "result": {
+    "item": "ancientwarfare:vehicle_upgrade_power"
+  }
+}

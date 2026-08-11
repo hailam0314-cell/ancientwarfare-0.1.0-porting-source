@@ -1,0 +1,20 @@
+{
+  "key": {
+    "I": {
+      "tag": "forge:ingots/iron"
+    },
+    "C": {
+      "item": "minecraft:coal"
+    }
+  },
+  "pattern": [
+    " C ",
+    "CIC",
+    " C "
+  ],
+  "required_research": "refining",
+  "result": {
+    "item": "ancientwarfare:rough_iron",
+    "count": 2
+  }
+}

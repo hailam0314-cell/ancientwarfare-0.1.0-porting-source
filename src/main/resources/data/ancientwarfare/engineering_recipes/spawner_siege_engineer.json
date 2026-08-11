@@ -1,0 +1,17 @@
+{
+  "key": {
+    "G": { "tag": "forge:ingots/gold" },
+    "F": { "item": "ancientwarfare:food_bundle" },
+    "T": { "item": "minecraft:crossbow" }
+  },
+  "pattern": [
+    "GF ",
+    "GT ",
+    "   "
+  ],
+  "required_research": "siege_warfare",
+  "result": {
+    "item": "ancientwarfare:npc_spawner",
+    "tag": { "npcType": "siege_engineer" }
+  }
+}

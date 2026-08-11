@@ -1,0 +1,19 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:transport_boat"
+    },
+    "M": {
+      "item": "ancientwarfare:ironshod_wood"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MPM",
+    "MMM"
+  ],
+  "required_research": "seafaring",
+  "result": {
+    "item": "ancientwarfare:transport_boat_iron_band_1"
+  }
+}

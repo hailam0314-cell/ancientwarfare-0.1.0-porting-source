@@ -1,0 +1,211 @@
+{
+    "pools":  [
+                  {
+                      "name":  "main",
+                      "rolls":  {
+                                    "min":  2,
+                                    "max":  3,
+                                    "type":  "minecraft:uniform"
+                                },
+                      "entries":  [
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:diamond_horse_armor",
+                                          "weight":  1,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  3
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "ancientwarfare:diamond_shield",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  6,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  10,
+                                                                               "max":  30,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "ancientwarfare:diamond_halberd",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  6,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "ancientwarfare:diamond_spear",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  6,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:diamond_sword",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  6,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  10,
+                                                                               "max":  30,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:diamond_axe",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  3
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  10,
+                                                                               "max":  30,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "ancientwarfare:diamond_lance",
+                                          "weight":  3,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  6,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:diamond_boots",
+                                          "weight":  4,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  3
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  10,
+                                                                               "max":  30,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:diamond_chestplate",
+                                          "weight":  4,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  3
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  10,
+                                                                               "max":  30,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:diamond_leggings",
+                                          "weight":  4,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  3
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  10,
+                                                                               "max":  30,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:diamond_helmet",
+                                          "weight":  4,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  3
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  10,
+                                                                               "max":  30,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      }
+                                  ]
+                  }
+              ]
+}

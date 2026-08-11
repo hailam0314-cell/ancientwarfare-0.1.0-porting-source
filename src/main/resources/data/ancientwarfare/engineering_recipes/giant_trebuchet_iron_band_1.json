@@ -1,0 +1,19 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:giant_trebuchet"
+    },
+    "M": {
+      "item": "ancientwarfare:ironshod_wood"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MPM",
+    "MMM"
+  ],
+  "required_research": "advanced_siege_warfare",
+  "result": {
+    "item": "ancientwarfare:giant_trebuchet_iron_band_1"
+  }
+}

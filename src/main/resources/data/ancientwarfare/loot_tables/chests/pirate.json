@@ -1,0 +1,29 @@
+{
+    "pools":  [
+                  {
+                      "name":  "pirate_coins",
+                      "rolls":  1,
+                      "entries":  [
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "ancientwarfare:coin",
+                                          "weight":  1,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  24,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{metal:\"copper\"}"
+                                                            }
+                                                        ]
+                                      }
+                                  ]
+                  }
+              ]
+}

@@ -1,0 +1,357 @@
+{
+    "pools":  [
+                  {
+                      "name":  "weapons",
+                      "rolls":  {
+                                    "min":  0,
+                                    "max":  1,
+                                    "type":  "minecraft:uniform"
+                                },
+                      "entries":  [
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "ancientwarfare:iron_shield",
+                                          "weight":  2,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  3
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  10,
+                                                                               "max":  30,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:bow",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  3
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  10,
+                                                                               "max":  30,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:iron_sword",
+                                          "weight":  2,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  3
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  10,
+                                                                               "max":  30,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "ancientwarfare:iron_spear",
+                                          "weight":  3,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  3
+                                                            }
+                                                        ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "name":  "ressources",
+                      "rolls":  {
+                                    "min":  1,
+                                    "max":  2,
+                                    "type":  "minecraft:uniform"
+                                },
+                      "bonus_rolls":  {
+                                          "min":  1,
+                                          "max":  2,
+                                          "type":  "minecraft:uniform"
+                                      },
+                      "entries":  [
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:sugar",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  9,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:glowstone_dust",
+                                          "weight":  3,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  6,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:spider_eye",
+                                          "weight":  4,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  9,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:fermented_spider_eye",
+                                          "weight":  2,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  6,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:glistering_melon_slice",
+                                          "weight":  4,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  9,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:rabbit_foot",
+                                          "weight":  1,
+                                          "quality":  2,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  3
+                                                            }
+                                                        ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "name":  "potions",
+                      "rolls":  {
+                                    "min":  1,
+                                    "max":  2,
+                                    "type":  "minecraft:uniform"
+                                },
+                      "bonus_rolls":  1,
+                      "entries":  [
+                                      {
+                                          "type":  "minecraft:item",
+                                          "entryName":  "water_bottle",
+                                          "name":  "minecraft:potion",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{Potion:\"minecraft:water\"}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  3
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "entryName":  "thick_potion",
+                                          "name":  "minecraft:potion",
+                                          "weight":  3,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{Potion:\"minecraft:thick\"}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  3
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "entryName":  "awkward_potion",
+                                          "name":  "minecraft:potion",
+                                          "weight":  3,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{Potion:\"minecraft:awkward\"}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  3
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "entryName":  "mundane_potion",
+                                          "name":  "minecraft:potion",
+                                          "weight":  2,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{Potion:\"minecraft:mundane\"}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  3
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:experience_bottle",
+                                          "weight":  3,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  9,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:glass_bottle",
+                                          "weight":  3,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  3
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "entryName":  "gnome_juice",
+                                          "name":  "minecraft:potion",
+                                          "weight":  1,
+                                          "quality":  2,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{CustomPotionEffects:[{Duration:4800,Id:26b,Amplifier:1b},{Duration:600,Id:27b,Amplifier:0b}],CustomPotionColor:65459,HideFlags:32,display:{Lore:[\"Suspicious\"],Name:\"Gnome Juice\"}}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  3
+                                                            }
+                                                        ]
+                                      }
+                                  ]
+                  },
+                  {
+                      "name":  "food",
+                      "rolls":  {
+                                    "min":  1,
+                                    "max":  2,
+                                    "type":  "minecraft:uniform"
+                                },
+                      "entries":  [
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:red_mushroom",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  9,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:brown_mushroom",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  9,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:bread",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  9,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            }
+                                                        ]
+                                      }
+                                  ]
+                  }
+              ]
+}

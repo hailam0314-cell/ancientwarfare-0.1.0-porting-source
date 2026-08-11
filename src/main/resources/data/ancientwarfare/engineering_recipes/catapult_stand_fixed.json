@@ -1,0 +1,25 @@
+{
+  "key": {
+    "T": {
+      "item": "ancientwarfare:treated_wood"
+    },
+    "A": {
+      "item": "ancientwarfare:torsion_unit"
+    },
+    "R": {
+      "item": "ancientwarfare:rough_wood"
+    },
+    "W": {
+      "item": "ancientwarfare:wooden_gear"
+    }
+  },
+  "pattern": [
+    " T ",
+    "TAT",
+    "RWR"
+  ],
+  "required_research": "siege_warfare",
+  "result": {
+    "item": "ancientwarfare:catapult_stand_fixed"
+  }
+}

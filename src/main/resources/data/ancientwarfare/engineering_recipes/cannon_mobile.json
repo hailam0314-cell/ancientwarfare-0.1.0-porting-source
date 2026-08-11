@@ -1,0 +1,28 @@
+{
+  "key": {
+    "I": {
+      "item": "ancientwarfare:fine_iron"
+    },
+    "P": {
+      "item": "ancientwarfare:powder_case"
+    },
+    "C": {
+      "item": "ancientwarfare:iron_casing"
+    },
+    "M": {
+      "item": "ancientwarfare:mobility_unit"
+    },
+    "W": {
+      "item": "ancientwarfare:iron_gear"
+    }
+  },
+  "pattern": [
+    "III",
+    "PCP",
+    "MWM"
+  ],
+  "required_research": "gunpowder",
+  "result": {
+    "item": "ancientwarfare:cannon_mobile"
+  }
+}

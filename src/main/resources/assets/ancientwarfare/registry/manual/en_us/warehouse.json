@@ -1,0 +1,112 @@
+{
+  "type": "manual_content",
+  "lang": "en_US",
+  "category": "warehouse",
+  "content": [
+    {
+      "content_type": "heading",
+      "text": "Warehouse System",
+      "level": 1
+    },
+    {
+      "content_type": "text",
+      "text": "The Warehouse system links storage blocks into one managed inventory. A Warehouse Control block defines the area, storage blocks hold items, interfaces move items in and out, and special tools show or link stock. The system is designed for future courier logistics and current hopper interaction."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:warehouse_control"
+    },
+    {
+      "content_type": "heading",
+      "text": "Warehouse Control",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Warehouse Control block is the core of a warehouse. Place storage blocks inside its bounds. The control GUI shows the combined contents of all storage blocks in range, and item counts can exceed normal stack size because they are totals across the whole warehouse. You can search items, sort by name or count, change ascending or descending order, and scroll through large warehouses. The control block also accepts items directly from the player and distributes them into available warehouse storage."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:warehouse_storage_small"
+    },
+    {
+      "content_type": "heading",
+      "text": "Warehouse Storage",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Warehouse Storage blocks are the actual item containers. Small, Medium, and Large storage blocks provide different capacities. They should be placed inside the Warehouse Control bounds. Players can open storage blocks directly, but the intended way to manage large stock is through the Warehouse Control block so counts and transfers stay synchronized."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:warehouse_interface"
+    },
+    {
+      "content_type": "heading",
+      "text": "Warehouse Interface",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Warehouse Interface connects automation, hoppers, and future couriers to warehouse stock. It supports input and output filtering. Configure filters in the interface GUI, then connect hoppers or machines to the appropriate sides. The interface is the preferred block for automatic item transfer because the control block is for management and overview."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:warehouse_crafting"
+    },
+    {
+      "content_type": "heading",
+      "text": "Warehouse Crafting Station",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Warehouse Crafting Station crafts using warehouse-connected resources. Insert a Research Book to allow recipes that require research. Configure the recipe, provide work energy or player interaction, and crafted outputs are placed into output slots. It also supports side configuration like other work blocks, preparing it for automation and logistics."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:warehouse_stock_viewer"
+    },
+    {
+      "content_type": "heading",
+      "text": "Warehouse Stock Viewer",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Warehouse Stock Viewer is a utility block for viewing stock information. Use it when you want a separate display or access point for warehouse contents without changing the main control block setup."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:warehouse_stock_linker"
+    },
+    {
+      "content_type": "heading",
+      "text": "Warehouse Stock Linker",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Warehouse Stock Linker is used to link stock-related blocks to a warehouse. It prepares the warehouse system for more advanced logistics and monitoring. Use it near warehouse control and viewer setups when a block needs to know which warehouse it belongs to."
+    },
+    {
+      "content_type": "heading",
+      "text": "Bounds and Outlines",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Warehouse Control has a configurable bounds area, shown by a white outline in the world. Storage and interface blocks must be inside the active bounds to participate. If a block is not counted by the warehouse, check the bounds first."
+    },
+    {
+      "content_type": "heading",
+      "text": "Avoiding Ghost Items",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "If an inventory appears to duplicate items visually, close and reopen it after transfers. The port includes synchronization fixes for direct storage interaction, but large warehouse transfers can still be easier to verify from the Warehouse Control screen because it shows total real stock."
+    }
+  ]
+}

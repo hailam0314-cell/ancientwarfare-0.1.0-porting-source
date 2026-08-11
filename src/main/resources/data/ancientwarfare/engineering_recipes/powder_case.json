@@ -1,0 +1,22 @@
+{
+  "key": {
+    "I": {
+      "item": "ancientwarfare:iron_casing"
+    },
+    "C": {
+      "item": "ancientwarfare:explosive_charge"
+    },
+    "E": {
+      "item": "ancientwarfare:equipment_bay"
+    }
+  },
+  "pattern": [
+    "ICI",
+    "CEC",
+    "ICI"
+  ],
+  "required_research": "gunpowder",
+  "result": {
+    "item": "ancientwarfare:powder_case"
+  }
+}

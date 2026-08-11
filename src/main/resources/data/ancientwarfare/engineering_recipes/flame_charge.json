@@ -1,0 +1,23 @@
+{
+  "key": {
+    "N": {
+      "item": "minecraft:netherrack"
+    },
+    "C": {
+      "item": "minecraft:coal"
+    },
+    "G": {
+      "item": "minecraft:gunpowder"
+    }
+  },
+  "pattern": [
+    "NCN",
+    "CGC",
+    "NCN"
+  ],
+  "required_research": "explosives",
+  "result": {
+    "item": "ancientwarfare:flame_charge",
+    "count": 4
+  }
+}

@@ -1,0 +1,22 @@
+{
+    "key":  {
+                "G":  {
+                          "item":  "ancientwarfare:iron_gear"
+                      },
+                "S":  {
+                          "item":  "ancientwarfare:steel_ingot"
+                      },
+                "T":  {
+                          "item":  "minecraft:diamond_pickaxe"
+                      }
+            },
+    "pattern":  [
+                    " S ",
+                    "GTG",
+                    " S "
+                ],
+    "required_research":  "refining",
+    "result":  {
+                   "item":  "ancientwarfare:worksite_upgrade_tool_quality_2"
+               }
+}

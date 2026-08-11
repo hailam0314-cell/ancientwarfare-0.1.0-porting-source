@@ -1,0 +1,20 @@
+{
+  "key": {
+    "C": {
+      "item": "ancientwarfare:cluster_charge"
+    },
+    "B": {
+      "item": "ancientwarfare:clay_casing"
+    }
+  },
+  "pattern": [
+    " C ",
+    "CBC",
+    " C "
+  ],
+  "required_research": "advanced_siege_warfare",
+  "result": {
+    "item": "ancientwarfare:ammo_cluster_shot_10",
+    "count": 4
+  }
+}

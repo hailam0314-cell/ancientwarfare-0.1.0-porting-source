@@ -1,0 +1,22 @@
+{
+    "key":  {
+                "G":  {
+                          "item":  "ancientwarfare:iron_gear"
+                      },
+                "L":  {
+                          "item":  "minecraft:lapis_lazuli"
+                      },
+                "T":  {
+                          "item":  "minecraft:enchanting_table"
+                      }
+            },
+    "pattern":  [
+                    " L ",
+                    "GTG",
+                    " L "
+                ],
+    "required_research":  "machinery",
+    "result":  {
+                   "item":  "ancientwarfare:worksite_upgrade_enchanted_tools_1"
+               }
+}

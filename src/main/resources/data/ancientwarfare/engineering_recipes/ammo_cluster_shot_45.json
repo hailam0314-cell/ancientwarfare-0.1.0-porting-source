@@ -1,0 +1,20 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:ammo_cluster_shot_30"
+    },
+    "M": {
+      "item": "ancientwarfare:cluster_charge"
+    }
+  },
+  "pattern": [
+    " M ",
+    "MPM",
+    " M "
+  ],
+  "required_research": "advanced_siege_warfare",
+  "result": {
+    "item": "ancientwarfare:ammo_cluster_shot_45",
+    "count": 4
+  }
+}

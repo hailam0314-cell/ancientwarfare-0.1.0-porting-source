@@ -1,0 +1,20 @@
+{
+  "key": {
+    "E": {
+      "item": "ancientwarfare:explosive_charge"
+    },
+    "C": {
+      "item": "ancientwarfare:iron_casing"
+    }
+  },
+  "pattern": [
+    " E ",
+    "ECE",
+    " E "
+  ],
+  "required_research": "advanced_siege_warfare",
+  "result": {
+    "item": "ancientwarfare:ammo_explosive_shot_10_big",
+    "count": 4
+  }
+}

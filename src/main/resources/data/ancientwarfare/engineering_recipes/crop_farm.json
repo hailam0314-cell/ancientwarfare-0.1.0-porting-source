@@ -1,0 +1,25 @@
+{
+    "key":  {
+                "G":  {
+                          "item":  "ancientwarfare:wooden_gear"
+                      },
+                "W":  {
+                          "item":  "minecraft:iron_hoe"
+                      },
+                "P":  {
+                          "tag":  "minecraft:planks"
+                      },
+                "C":  {
+                          "item":  "minecraft:chest"
+                      }
+            },
+    "pattern":  [
+                    "PPP",
+                    "GWG",
+                    "PCP"
+                ],
+    "required_research":  "agriculture",
+    "result":  {
+                   "item":  "ancientwarfare:crop_farm"
+               }
+}

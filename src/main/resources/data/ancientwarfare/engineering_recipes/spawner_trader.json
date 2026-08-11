@@ -1,0 +1,18 @@
+{
+  "key": {
+    "G": { "tag": "forge:ingots/gold" },
+    "F": { "item": "ancientwarfare:food_bundle" },
+    "T": { "item": "minecraft:white_wool" },
+    "B": { "item": "minecraft:book" }
+  },
+  "pattern": [
+    "GF ",
+    "GTB",
+    "   "
+  ],
+  "required_research": "trade",
+  "result": {
+    "item": "ancientwarfare:npc_spawner",
+    "tag": { "npcType": "trader" }
+  }
+}

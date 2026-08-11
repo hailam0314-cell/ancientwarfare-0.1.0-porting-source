@@ -1,0 +1,19 @@
+{
+  "key": {
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "I": {
+      "item": "ancientwarfare:armor_iron"
+    }
+  },
+  "pattern": [
+    "OOO",
+    "OIO",
+    "OOO"
+  ],
+  "required_research": "advanced_siege_warfare",
+  "result": {
+    "item": "ancientwarfare:armor_obsidian"
+  }
+}

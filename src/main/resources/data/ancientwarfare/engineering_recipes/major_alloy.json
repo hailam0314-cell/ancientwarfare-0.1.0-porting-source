@@ -1,0 +1,23 @@
+{
+  "key": {
+    "S": {
+      "item": "ancientwarfare:steel_ingot"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "R": {
+      "item": "ancientwarfare:minor_alloy"
+    }
+  },
+  "pattern": [
+    "SDD",
+    "DRD",
+    "DDS"
+  ],
+  "required_research": "mass_production",
+  "result": {
+    "item": "ancientwarfare:major_alloy",
+    "count": 2
+  }
+}

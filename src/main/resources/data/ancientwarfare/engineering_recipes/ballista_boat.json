@@ -1,0 +1,28 @@
+{
+  "key": {
+    "S": {
+      "item": "minecraft:string"
+    },
+    "T": {
+      "item": "ancientwarfare:treated_wood"
+    },
+    "A": {
+      "item": "ancientwarfare:torsion_unit"
+    },
+    "B": {
+      "item": "minecraft:oak_boat"
+    },
+    "W": {
+      "item": "ancientwarfare:mobility_unit"
+    }
+  },
+  "pattern": [
+    "STS",
+    "TAT",
+    "BWB"
+  ],
+  "required_research": "naval_warfare",
+  "result": {
+    "item": "ancientwarfare:ballista_boat"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "key": {
+    "I": {
+      "item": "ancientwarfare:iron_core_wood"
+    },
+    "T": {
+      "item": "ancientwarfare:treated_wood"
+    },
+    "C": {
+      "item": "ancientwarfare:counter_weight_unit"
+    },
+    "M": {
+      "item": "ancientwarfare:mobility_unit"
+    },
+    "W": {
+      "item": "ancientwarfare:iron_gear"
+    }
+  },
+  "pattern": [
+    "III",
+    "TCT",
+    "MWM"
+  ],
+  "required_research": "siege_warfare",
+  "result": {
+    "item": "ancientwarfare:battering_ram"
+  }
+}

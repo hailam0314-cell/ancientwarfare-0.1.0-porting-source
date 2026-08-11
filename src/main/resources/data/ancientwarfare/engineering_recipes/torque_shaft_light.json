@@ -1,0 +1,19 @@
+{
+    "key":  {
+                "S":  {
+                          "item":  "ancientwarfare:wooden_shaft"
+                      },
+                "G":  {
+                          "item":  "ancientwarfare:wooden_gear"
+                      }
+            },
+    "pattern":  [
+                    "S  ",
+                    "S  ",
+                    "G  "
+                ],
+    "required_research":  "the_wheel",
+    "result":  {
+                   "item":  "ancientwarfare:torque_shaft_light"
+               }
+}

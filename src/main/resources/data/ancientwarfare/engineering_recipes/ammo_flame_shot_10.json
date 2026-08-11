@@ -1,0 +1,20 @@
+{
+  "key": {
+    "F": {
+      "item": "ancientwarfare:flame_charge"
+    },
+    "C": {
+      "item": "ancientwarfare:clay_casing"
+    }
+  },
+  "pattern": [
+    " F ",
+    "FCF",
+    " F "
+  ],
+  "required_research": "explosives",
+  "result": {
+    "item": "ancientwarfare:ammo_flame_shot_10",
+    "count": 4
+  }
+}

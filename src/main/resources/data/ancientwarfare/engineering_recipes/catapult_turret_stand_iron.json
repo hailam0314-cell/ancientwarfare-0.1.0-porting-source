@@ -1,0 +1,19 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:catapult_turret_stand_iron_band_2"
+    },
+    "M": {
+      "item": "ancientwarfare:iron_core_wood"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MPM",
+    "MMM"
+  ],
+  "required_research": "advanced_siege_warfare",
+  "result": {
+    "item": "ancientwarfare:catapult_turret_stand_iron"
+  }
+}

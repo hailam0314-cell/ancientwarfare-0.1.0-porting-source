@@ -1,0 +1,6 @@
+{
+  "key": { "P": { "tag": "forge:ingots/iron" }, "R": { "item": "minecraft:redstone" }, "S": { "item": "minecraft:stone" } },
+  "pattern": ["SPS", "SPS", "SRS"],
+  "required_research": "construction",
+  "result": { "item": "ancientwarfare:gate_spawner_iron" }
+}

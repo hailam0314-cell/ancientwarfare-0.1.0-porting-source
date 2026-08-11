@@ -1,0 +1,16 @@
+{
+  "key": {
+    "P": { "tag": "minecraft:planks" },
+    "L": { "item": "minecraft:leather" }
+  },
+  "pattern": [
+    "PLP",
+    " P ",
+    "   "
+  ],
+  "required_research": "leadership",
+  "result": {
+    "item": "ancientwarfare:bard_instrument",
+    "tag": { "instrument": "drum" }
+  }
+}

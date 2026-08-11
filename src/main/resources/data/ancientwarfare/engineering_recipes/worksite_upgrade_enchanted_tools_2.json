@@ -1,0 +1,25 @@
+{
+    "key":  {
+                "D":  {
+                          "item":  "minecraft:diamond"
+                      },
+                "L":  {
+                          "item":  "minecraft:lapis_lazuli"
+                      },
+                "T":  {
+                          "item":  "minecraft:enchanting_table"
+                      },
+                "G":  {
+                          "item":  "ancientwarfare:steel_gear"
+                      }
+            },
+    "pattern":  [
+                    "DLD",
+                    "GTG",
+                    "DLD"
+                ],
+    "required_research":  "mass_production",
+    "result":  {
+                   "item":  "ancientwarfare:worksite_upgrade_enchanted_tools_2"
+               }
+}

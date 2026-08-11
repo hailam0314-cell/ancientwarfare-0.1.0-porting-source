@@ -1,0 +1,19 @@
+{
+    "key":  {
+                "S":  {
+                          "item":  "minecraft:stick"
+                      },
+                "M":  {
+                          "tag":  "minecraft:planks"
+                      }
+            },
+    "pattern":  [
+                    "MSM",
+                    " S ",
+                    " S "
+                ],
+    "required_research":  "engineering",
+    "result":  {
+                   "item":  "ancientwarfare:wooden_hammer"
+               }
+}

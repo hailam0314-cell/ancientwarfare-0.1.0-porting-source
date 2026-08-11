@@ -1,0 +1,97 @@
+{
+    "pools":  [
+                  {
+                      "name":  "main",
+                      "rolls":  {
+                                    "min":  3,
+                                    "max":  4,
+                                    "type":  "minecraft:uniform"
+                                },
+                      "entries":  [
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:dark_oak_log",
+                                          "weight":  6,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  18,
+                                                                              "max":  36,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:dark_oak_planks",
+                                          "weight":  6,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  18,
+                                                                              "max":  36,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:dark_oak_sapling",
+                                          "weight":  6,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  18,
+                                                                              "max":  36,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:apple",
+                                          "weight":  3,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  9,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:iron_axe",
+                                          "weight":  2,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "min":  3,
+                                                                              "max":  3,
+                                                                              "type":  "minecraft:uniform"
+                                                                          }
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  10,
+                                                                               "max":  30,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      }
+                                  ]
+                  }
+              ]
+}

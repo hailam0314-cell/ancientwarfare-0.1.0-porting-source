@@ -1,0 +1,22 @@
+{
+  "key": {
+    "S": {
+      "item": "minecraft:string"
+    },
+    "I": {
+      "item": "ancientwarfare:fine_iron"
+    },
+    "R": {
+      "item": "ancientwarfare:torsion_unit"
+    }
+  },
+  "pattern": [
+    "SIS",
+    "IRI",
+    "SIS"
+  ],
+  "required_research": "advanced_siege_warfare",
+  "result": {
+    "item": "ancientwarfare:vehicle_upgrade_reload"
+  }
+}

@@ -1,0 +1,19 @@
+{
+    "key":  {
+                "S":  {
+                          "item":  "ancientwarfare:steel_ingot"
+                      },
+                "B":  {
+                          "item":  "ancientwarfare:steel_bearings"
+                      }
+            },
+    "pattern":  [
+                    "SSS",
+                    "BSB",
+                    "SSS"
+                ],
+    "required_research":  "mass_production",
+    "result":  {
+                   "item":  "ancientwarfare:flywheel_storage_medium"
+               }
+}

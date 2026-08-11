@@ -1,0 +1,20 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:ammo_flame_shot_30"
+    },
+    "M": {
+      "item": "ancientwarfare:flame_charge"
+    }
+  },
+  "pattern": [
+    " M ",
+    "MPM",
+    " M "
+  ],
+  "required_research": "explosives",
+  "result": {
+    "item": "ancientwarfare:ammo_flame_shot_45",
+    "count": 4
+  }
+}

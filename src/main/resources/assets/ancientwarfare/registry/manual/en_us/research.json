@@ -1,0 +1,120 @@
+{
+  "type": "manual_content",
+  "lang": "en_US",
+  "category": "research",
+  "content": [
+    {
+      "content_type": "heading",
+      "text": "Core Systems",
+      "level": 1
+    },
+    {
+      "content_type": "text",
+      "text": "Ancient Warfare is built around research, specialized crafting stations, orders, and mechanical power. Most advanced blocks and NPC items are not normal crafting table recipes. They are unlocked through research and then crafted in an Ancient Warfare station with a Research Book."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:manual"
+    },
+    {
+      "content_type": "heading",
+      "text": "Treatise on the Principles of Ruling",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Treatise is this manual. Right-click it to open the guide. The ported guide is organized by topic: Research, Torque, Machines, Warehouse, and NPCs. If a block appears in the Ancient Warfare creative tabs but does not behave like a vanilla block, check this manual first."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:research_book"
+    },
+    {
+      "content_type": "heading",
+      "text": "Research Book",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Research Book stores player research progress. Right-click the book to bind it to yourself and to open it. Put the bound book into Research and Engineering stations to let those stations read your unlocked research. Copies of a bound book can be used to move the same progress between stations."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:research_note"
+    },
+    {
+      "content_type": "heading",
+      "text": "Research Notes",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Research Notes are part of the research chain for advanced Ancient Warfare content. They are used by the research system rather than as general-purpose paper. Keep notes and books near your Research Bench, because many automation, torque, warehouse, and NPC recipes depend on research progress."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:research_station"
+    },
+    {
+      "content_type": "heading",
+      "text": "Research Bench",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Research Bench is where research is completed. Place your bound Research Book in the book slot, choose research entries from the queue menu, and supply the requested materials. When the requirements are satisfied the bench consumes materials and advances the queued research. Research gates many important recipes, including workstations, torque machines, warehouse blocks, NPC spawners, orders, and instruments."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:engineering_station"
+    },
+    {
+      "content_type": "heading",
+      "text": "Engineering Bench",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Engineering Bench crafts Ancient Warfare items that require research. Insert a Research Book, place the recipe pattern in the crafting grid, and take the output when the recipe is unlocked. Many Ancient Warfare recipes use components such as gears, shafts, bearings, steel, quills, hammers, orders, upgrades, workstations, torque blocks, and NPC items. If a recipe does not work in a vanilla crafting table, try the Engineering Bench with the correct research completed."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:wooden_gear"
+    },
+    {
+      "content_type": "heading",
+      "text": "Mechanical Components",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Gears, shafts, and bearings are the backbone of the automation and torque crafting chain. Wooden parts are early components, iron parts are stronger, and steel parts support later machines and heavy torque equipment. Keep a supply of wooden gears, iron gears, steel gears, shafts, bearings, and steel ingots if you plan to build workstations, generators, torque transport, or flywheels."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:wooden_hammer"
+    },
+    {
+      "content_type": "heading",
+      "text": "Hammer",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Hammers are utility tools for Ancient Warfare machines and torque blocks. Use them to change orientation or connection modes on torque shafts, junctions, distributors, and related blocks. Empty-hand right-clicking many torque blocks displays their stored, input, output, and loss values; hammer use changes the machine instead of opening the status display."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:backpack"
+    },
+    {
+      "content_type": "heading",
+      "text": "Backpacks",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Backpacks provide portable storage in several sizes. They are useful while building large automation lines, gathering resources for research, or carrying NPC equipment and orders. Backpacks are ordinary player tools and do not replace warehouse storage."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "key": {
+    "I": {
+      "item": "ancientwarfare:fine_iron"
+    },
+    "P": {
+      "item": "ancientwarfare:powder_case"
+    },
+    "C": {
+      "item": "ancientwarfare:iron_casing"
+    },
+    "B": {
+      "item": "ancientwarfare:turret_components"
+    },
+    "T": {
+      "item": "ancientwarfare:treated_wood"
+    }
+  },
+  "pattern": [
+    "III",
+    "PCP",
+    "BTB"
+  ],
+  "required_research": "gunpowder",
+  "result": {
+    "item": "ancientwarfare:cannon_turret_stand"
+  }
+}

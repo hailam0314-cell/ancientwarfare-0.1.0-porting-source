@@ -1,0 +1,25 @@
+{
+    "key":  {
+                "G":  {
+                          "item":  "ancientwarfare:iron_gear"
+                      },
+                "R":  {
+                          "item":  "minecraft:redstone"
+                      },
+                "P":  {
+                          "tag":  "minecraft:planks"
+                      },
+                "B":  {
+                          "item":  "minecraft:book"
+                      }
+            },
+    "pattern":  [
+                    "RGR",
+                    "PBP",
+                    "RGR"
+                ],
+    "required_research":  "mass_production",
+    "result":  {
+                   "item":  "ancientwarfare:warehouse_stock_linker"
+               }
+}

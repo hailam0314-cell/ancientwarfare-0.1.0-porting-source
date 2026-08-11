@@ -1,0 +1,7 @@
+package net.shadowmage.ancientwarfare.core.client;
+import net.minecraft.client.gui.GuiGraphics; import net.minecraft.client.gui.components.*; import net.minecraft.client.gui.screens.Screen; import net.minecraft.network.chat.Component; import net.shadowmage.ancientwarfare.core.forge.AWCoreNetwork; import net.shadowmage.ancientwarfare.core.tile.MailboxBlockEntity;
+public class MailboxNameSelectScreen extends Screen { private final Screen parent; private final MailboxBlockEntity box; private EditBox input; public MailboxNameSelectScreen(Screen parent,MailboxBlockEntity b){super(Component.literal("Mailbox Name"));this.parent=parent;box=b;}
+ @Override protected void init(){int l=(width-256)/2,t=(height-120)/2;input=new EditBox(font,l+12,t+30,232,20,Component.literal("Mailbox name"));input.setValue(box.getMailboxName());addRenderableWidget(input);addRenderableWidget(Button.builder(Component.literal("Save name"),b->{String name=input.getValue().trim();box.setMailboxName(name);AWCoreNetwork.sendMailboxConfig(box.getBlockPos(),0,name,false);onClose();}).bounds(l+12,t+58,112,20).build());addRenderableWidget(Button.builder(Component.literal("Back"),b->onClose()).bounds(l+132,t+58,112,20).build());setInitialFocus(input);}
+ @Override public void onClose(){minecraft.setScreen(parent);}
+ @Override public void render(GuiGraphics g,int x,int y,float p){int l=(width-256)/2,t=(height-120)/2;g.fill(l,t,l+256,t+120,0xFF2B2B2B);g.drawString(font,title,l+12,t+10,0xFFFFFF,false);super.render(g,x,y,p);}
+}

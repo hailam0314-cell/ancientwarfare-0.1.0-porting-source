@@ -1,0 +1,159 @@
+{
+  "type": "manual_content",
+  "lang": "en_US",
+  "category": "machines",
+  "content": [
+    {
+      "content_type": "heading",
+      "text": "Automation Machines",
+      "level": 1
+    },
+    {
+      "content_type": "text",
+      "text": "Ancient Warfare workstations automate resource production. They can receive work energy from suitable NPC workers or from torque. Most workstations have tool slots, input slots, output slots, upgrade slots, a Bounds screen, and a Sides screen. The visible white outline shows the active work area. The Sides screen configures which faces are used for input and output, preparing the block for hoppers, warehouse interfaces, and courier logistics."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:work_order"
+    },
+    {
+      "content_type": "heading",
+      "text": "Work Orders",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "A Work Order stores target blocks for a worker. Aim at a block and press the Ancient Warfare work-order key, default Z, to add a point. Right-click the order to view saved points. Put a Work Order in an NPC order slot when that worker should use manually selected work targets instead of only using workstations."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:crop_farm"
+    },
+    {
+      "content_type": "heading",
+      "text": "Crop Farm",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Crop Farm plants and harvests crops in front of the block. Put seeds or plantable crop items in the resource slots, bonemeal if desired, and tools if the farm requires them. It supports ordinary crops, nether wart when fully grown, berry harvesting without destroying the bush, tall crops such as sugar cane, bamboo, and cactus by cutting upper growth, and stem crops such as pumpkin and melon by harvesting the fruit without breaking the stem. Cocoa is not handled here; use the Fruit Farm."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:animal_farm"
+    },
+    {
+      "content_type": "heading",
+      "text": "Animal Farm",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Animal Farm breeds animals inside its work area. Put breeding food in the food slots. The farm supports vanilla animals with their normal breeding foods. Its control screen lets you set animal population limits; animals over the configured limit can be automatically culled. Unconfigured animals are treated as limit 0, so set limits before enabling slaughter behavior."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:tree_farm"
+    },
+    {
+      "content_type": "heading",
+      "text": "Tree Farm",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Tree Farm plants saplings and cuts trees in its work area. Put saplings in the sapling slots and axes or suitable tools in the tool slots. When harvesting, the farm removes logs and leaves within its configured work area rather than only checking adjacent leaves, making it more tolerant of large or irregular vanilla trees."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:fish_farm"
+    },
+    {
+      "content_type": "heading",
+      "text": "Fish Farm",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Fish Farm produces vanilla fishing loot when its work area contains water. It does not require a river or ocean biome. Configure the bounds so water is inside the area, then provide work energy. The control screen can enable fish and ink harvesting options."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:fruit_farm"
+    },
+    {
+      "content_type": "heading",
+      "text": "Fruit Farm",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Fruit Farm handles fruit-style harvesting such as cocoa and other fruit crops that should not be treated as ordinary field crops. Configure the bounds around the plants and provide tools or resources as needed. Use it when harvesting should preserve the plant or trunk rather than replanting a field."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:quarry"
+    },
+    {
+      "content_type": "heading",
+      "text": "Quarry",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Quarry mines blocks in its configured area. In this port it can mine almost any block in range except bedrock, reflecting the wider block variety of modern Minecraft. Put suitable tools in the tool slots and provide work energy. The Quarry has larger maximum bounds than most farms and can use special quarry range upgrades."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:worksite_upgrade_size_medium"
+    },
+    {
+      "content_type": "heading",
+      "text": "Bounds Upgrades",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Most workstations start with a 5 by 5 maximum work area. Put Bounds Upgrade items into the workstation upgrade slots, then open the Bounds screen to actually increase the area. The medium size upgrade allows up to 9 by 9. The large size upgrade allows up to 16 by 16. Bounds changes adjust one side at a time and the white outline updates to match the active area."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:worksite_upgrade_quarry_medium"
+    },
+    {
+      "content_type": "heading",
+      "text": "Quarry Upgrades",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Quarry-specific range upgrades raise the Quarry's maximum bounds. Insert them into the Quarry upgrade slots and then adjust the area in the Bounds screen. The preview grid and world outline show the active mining area."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:worksite_upgrade_enchanted_tools_1"
+    },
+    {
+      "content_type": "heading",
+      "text": "Tool Upgrades",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Tool Quality upgrades improve how workstations treat tools. Enchanted Tools upgrades apply enchantment-style benefits to workstation tool use. Insert upgrades into the workstation upgrade slots. Upgrades do not replace tools; they improve the workstation's use of the tool slots."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:chunk_loader_simple"
+    },
+    {
+      "content_type": "heading",
+      "text": "Chunk Loader Upgrades",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Chunk loading upgrades exist in the item set but should be used carefully. The current preferred chunk loading block is the Simple Chunk Loader in the Torque category. Worksite chunk loading can be expanded later if server behavior requires it."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+﻿{
+    "key":  {
+                "S":  {
+                          "item":  "minecraft:stick"
+                      },
+                "M":  {
+                          "tag":  "forge:ingots/iron"
+                      }
+            },
+    "pattern":  [
+                    " MM",
+                    " SM",
+                    "S  "
+                ],
+    "required_research":  "leadership",
+    "result":  {
+                   "item":  "ancientwarfare:iron_halberd"
+               }
+}

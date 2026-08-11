@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "ancientwarfare:block/coin_stack_gold" }
+  }
+}

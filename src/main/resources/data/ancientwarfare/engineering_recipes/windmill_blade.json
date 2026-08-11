@@ -1,0 +1,20 @@
+{
+    "key":  {
+                "W":  {
+                          "item":  "minecraft:white_wool"
+                      },
+                "S":  {
+                          "item":  "minecraft:stick"
+                      }
+            },
+    "pattern":  [
+                    "WWW",
+                    "WSW",
+                    "WWW"
+                ],
+    "required_research":  "the_wheel",
+    "result":  {
+                   "item":  "ancientwarfare:windmill_blade",
+                   "count":  4
+               }
+}

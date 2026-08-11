@@ -1,0 +1,22 @@
+{
+    "key":  {
+                "G":  {
+                          "item":  "ancientwarfare:iron_gear"
+                      },
+                "S":  {
+                          "item":  "ancientwarfare:iron_shaft"
+                      },
+                "B":  {
+                          "item":  "ancientwarfare:iron_bearings"
+                      }
+            },
+    "pattern":  [
+                    "SBS",
+                    "BGG",
+                    "SBS"
+                ],
+    "required_research":  "machinery",
+    "result":  {
+                   "item":  "ancientwarfare:torque_distributor_medium"
+               }
+}

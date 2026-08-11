@@ -1,0 +1,19 @@
+{
+    "key":  {
+                "S":  {
+                          "item":  "minecraft:stone"
+                      },
+                "G":  {
+                          "item":  "ancientwarfare:iron_gear"
+                      }
+            },
+    "pattern":  [
+                    " S ",
+                    "SGS",
+                    " S "
+                ],
+    "required_research":  "mining",
+    "result":  {
+                   "item":  "ancientwarfare:worksite_upgrade_quarry_medium"
+               }
+}

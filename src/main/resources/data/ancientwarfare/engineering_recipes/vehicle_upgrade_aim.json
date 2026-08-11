@@ -1,0 +1,22 @@
+{
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "Q": {
+      "item": "ancientwarfare:iron_quill"
+    }
+  },
+  "pattern": [
+    "RGR",
+    "GQG",
+    "RGR"
+  ],
+  "required_research": "ballistics",
+  "result": {
+    "item": "ancientwarfare:vehicle_upgrade_aim"
+  }
+}

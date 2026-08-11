@@ -1,0 +1,20 @@
+{
+  "key": {
+    "C": {
+      "item": "ancientwarfare:cluster_charge"
+    },
+    "M": {
+      "item": "ancientwarfare:iron_casing"
+    }
+  },
+  "pattern": [
+    " M ",
+    "MCM",
+    " M "
+  ],
+  "required_research": "gunpowder",
+  "result": {
+    "item": "ancientwarfare:ammo_canister_shot_5",
+    "count": 4
+  }
+}

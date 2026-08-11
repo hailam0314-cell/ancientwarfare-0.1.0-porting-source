@@ -1,0 +1,20 @@
+{
+  "key": {
+    "S": {
+      "item": "minecraft:stone"
+    },
+    "C": {
+      "item": "ancientwarfare:clay_casing"
+    }
+  },
+  "pattern": [
+    " S ",
+    "SCS",
+    " S "
+  ],
+  "required_research": "siege_warfare",
+  "result": {
+    "item": "ancientwarfare:ammo_stone_shot_10",
+    "count": 4
+  }
+}

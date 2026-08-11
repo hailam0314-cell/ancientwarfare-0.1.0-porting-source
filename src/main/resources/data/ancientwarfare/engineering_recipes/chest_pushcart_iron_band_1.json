@@ -1,0 +1,19 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:chest_pushcart"
+    },
+    "M": {
+      "item": "ancientwarfare:ironshod_wood"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MPM",
+    "MMM"
+  ],
+  "required_research": "the_wheel",
+  "result": {
+    "item": "ancientwarfare:chest_pushcart_iron_band_1"
+  }
+}

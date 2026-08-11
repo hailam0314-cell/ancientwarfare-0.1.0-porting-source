@@ -1,0 +1,19 @@
+{
+    "key":  {
+                "S":  {
+                          "item":  "ancientwarfare:steel_ingot"
+                      },
+                "M":  {
+                          "item":  "ancientwarfare:warehouse_storage_medium"
+                      }
+            },
+    "pattern":  [
+                    "SSS",
+                    "SMS",
+                    "SSS"
+                ],
+    "required_research":  "mass_production",
+    "result":  {
+                   "item":  "ancientwarfare:warehouse_storage_large"
+               }
+}

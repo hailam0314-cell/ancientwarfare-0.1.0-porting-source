@@ -1,0 +1,23 @@
+{
+  "key": {
+    "C": {
+      "item": "ancientwarfare:cluster_charge"
+    },
+    "R": {
+      "item": "ancientwarfare:ammo_hwacha_rocket"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    }
+  },
+  "pattern": [
+    " C ",
+    " R ",
+    " P "
+  ],
+  "required_research": "rocketry",
+  "result": {
+    "item": "ancientwarfare:ammo_hwacha_rocket_airburst",
+    "count": 8
+  }
+}

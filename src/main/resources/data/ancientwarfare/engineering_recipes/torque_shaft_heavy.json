@@ -1,0 +1,19 @@
+{
+    "key":  {
+                "S":  {
+                          "item":  "ancientwarfare:steel_shaft"
+                      },
+                "G":  {
+                          "item":  "ancientwarfare:steel_gear"
+                      }
+            },
+    "pattern":  [
+                    "S  ",
+                    "S  ",
+                    "G  "
+                ],
+    "required_research":  "mass_production",
+    "result":  {
+                   "item":  "ancientwarfare:torque_shaft_heavy"
+               }
+}

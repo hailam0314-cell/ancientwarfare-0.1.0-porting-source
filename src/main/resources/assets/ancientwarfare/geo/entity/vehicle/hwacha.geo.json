@@ -1,0 +1,3157 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.ancientwarfare.hwacha",
+        "texture_width": 320,
+        "texture_height": 64,
+        "visible_bounds_width": 5,
+        "visible_bounds_height": 3,
+        "visible_bounds_offset": [
+          0,
+          0.6562,
+          0.4609
+        ]
+      },
+      "bones": [
+        {
+          "name": "body",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "left_wheel",
+          "pivot": [
+            15.0,
+            7.0,
+            -2.0
+          ],
+          "parent": "body"
+        },
+        {
+          "name": "left_wheel_wheel_block",
+          "pivot": [
+            15.0,
+            7.0,
+            -2.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                13.0,
+                0,
+                -9.0
+              ],
+              "size": [
+                4.0,
+                14.0,
+                14.0
+              ],
+              "uv": [
+                192,
+                0
+              ]
+            }
+          ],
+          "parent": "left_wheel"
+        },
+        {
+          "name": "left_wheel_hub",
+          "pivot": [
+            15.0,
+            7.0,
+            -2.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                12.5,
+                5.0,
+                -4.0
+              ],
+              "size": [
+                5.0,
+                4.0,
+                4.0
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "left_wheel"
+        },
+        {
+          "name": "left_wheel_vertical_spoke",
+          "pivot": [
+            15.0,
+            7.0,
+            -2.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                12.4,
+                2.0,
+                -2.5
+              ],
+              "size": [
+                5.2,
+                10.0,
+                1.0
+              ],
+              "uv": [
+                64,
+                0
+              ]
+            }
+          ],
+          "parent": "left_wheel"
+        },
+        {
+          "name": "left_wheel_horizontal_spoke",
+          "pivot": [
+            15.0,
+            7.0,
+            -2.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                12.4,
+                6.5,
+                -7.0
+              ],
+              "size": [
+                5.2,
+                1.0,
+                10.0
+              ],
+              "uv": [
+                64,
+                0
+              ]
+            }
+          ],
+          "parent": "left_wheel"
+        },
+        {
+          "name": "right_wheel",
+          "pivot": [
+            -15.0,
+            7.0,
+            -2.0
+          ],
+          "parent": "body"
+        },
+        {
+          "name": "right_wheel_wheel_block",
+          "pivot": [
+            -15.0,
+            7.0,
+            -2.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -17.0,
+                0,
+                -9.0
+              ],
+              "size": [
+                4.0,
+                14.0,
+                14.0
+              ],
+              "uv": [
+                192,
+                0
+              ]
+            }
+          ],
+          "parent": "right_wheel"
+        },
+        {
+          "name": "right_wheel_hub",
+          "pivot": [
+            -15.0,
+            7.0,
+            -2.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -17.5,
+                5.0,
+                -4.0
+              ],
+              "size": [
+                5.0,
+                4.0,
+                4.0
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "right_wheel"
+        },
+        {
+          "name": "right_wheel_vertical_spoke",
+          "pivot": [
+            -15.0,
+            7.0,
+            -2.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -17.6,
+                2.0,
+                -2.5
+              ],
+              "size": [
+                5.2,
+                10.0,
+                1.0
+              ],
+              "uv": [
+                64,
+                0
+              ]
+            }
+          ],
+          "parent": "right_wheel"
+        },
+        {
+          "name": "right_wheel_horizontal_spoke",
+          "pivot": [
+            -15.0,
+            7.0,
+            -2.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -17.6,
+                6.5,
+                -7.0
+              ],
+              "size": [
+                5.2,
+                1.0,
+                10.0
+              ],
+              "uv": [
+                64,
+                0
+              ]
+            }
+          ],
+          "parent": "right_wheel"
+        },
+        {
+          "name": "launcher",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "parent": "body",
+          "rotation": [
+            -24.0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "rocket_grid",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "rocket_1_1",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.35,
+                10.65,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_1_2",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.35,
+                10.65,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_1_3",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.35,
+                10.65,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_1_4",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.35,
+                10.65,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_1_5",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.35,
+                10.65,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_1_6",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.65,
+                10.65,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_1_7",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                3.65,
+                10.65,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_1_8",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.65,
+                10.65,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_1_9",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                7.65,
+                10.65,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_2_1",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.35,
+                12.8,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_2_2",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.35,
+                12.8,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_2_3",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.35,
+                12.8,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_2_4",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.35,
+                12.8,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_2_5",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.35,
+                12.8,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_2_6",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.65,
+                12.8,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_2_7",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                3.65,
+                12.8,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_2_8",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.65,
+                12.8,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_2_9",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                7.65,
+                12.8,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_3_1",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.35,
+                14.95,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_3_2",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.35,
+                14.95,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_3_3",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.35,
+                14.95,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_3_4",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.35,
+                14.95,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_3_5",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.35,
+                14.95,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_3_6",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.65,
+                14.95,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_3_7",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                3.65,
+                14.95,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_3_8",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.65,
+                14.95,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_3_9",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                7.65,
+                14.95,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_4_1",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.35,
+                17.1,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_4_2",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.35,
+                17.1,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_4_3",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.35,
+                17.1,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_4_4",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.35,
+                17.1,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_4_5",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.35,
+                17.1,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_4_6",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.65,
+                17.1,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_4_7",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                3.65,
+                17.1,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_4_8",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.65,
+                17.1,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "rocket_4_9",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                7.65,
+                17.1,
+                -21.6
+              ],
+              "size": [
+                0.7,
+                0.7,
+                10.1
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_1_1",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.55,
+                10.45,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_1_2",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.55,
+                10.45,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_1_3",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.55,
+                10.45,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_1_4",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.55,
+                10.45,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_1_5",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.55,
+                10.45,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_1_6",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.45,
+                10.45,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_1_7",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                3.45,
+                10.45,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_1_8",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.45,
+                10.45,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_1_9",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                7.45,
+                10.45,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_2_1",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.55,
+                12.6,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_2_2",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.55,
+                12.6,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_2_3",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.55,
+                12.6,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_2_4",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.55,
+                12.6,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_2_5",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.55,
+                12.6,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_2_6",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.45,
+                12.6,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_2_7",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                3.45,
+                12.6,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_2_8",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.45,
+                12.6,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_2_9",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                7.45,
+                12.6,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_3_1",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.55,
+                14.75,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_3_2",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.55,
+                14.75,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_3_3",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.55,
+                14.75,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_3_4",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.55,
+                14.75,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_3_5",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.55,
+                14.75,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_3_6",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.45,
+                14.75,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_3_7",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                3.45,
+                14.75,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_3_8",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.45,
+                14.75,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_3_9",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                7.45,
+                14.75,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_4_1",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.55,
+                16.9,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_4_2",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.55,
+                16.9,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_4_3",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.55,
+                16.9,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_4_4",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.55,
+                16.9,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_4_5",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.55,
+                16.9,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_4_6",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.45,
+                16.9,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_4_7",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                3.45,
+                16.9,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_4_8",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.45,
+                16.9,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "port_shadow_4_9",
+          "pivot": [
+            0,
+            19.0,
+            -20.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                7.45,
+                16.9,
+                -21.95
+              ],
+              "size": [
+                1.1,
+                1.1,
+                0.3
+              ],
+              "uv": [
+                256,
+                0
+              ]
+            }
+          ],
+          "parent": "rocket_grid"
+        },
+        {
+          "name": "launcher_base_beam",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -13.0,
+                8.0,
+                -14.0
+              ],
+              "size": [
+                26.0,
+                2.0,
+                4.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "launcher_left_side",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                10.0,
+                9.0,
+                -20.0
+              ],
+              "size": [
+                2.0,
+                12.0,
+                13.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "launcher_right_side",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -12.0,
+                9.0,
+                -20.0
+              ],
+              "size": [
+                2.0,
+                12.0,
+                13.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "launcher_top",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -10.0,
+                19.0,
+                -20.0
+              ],
+              "size": [
+                20.0,
+                2.0,
+                13.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "launcher_front_frame_top",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -11.0,
+                19.0,
+                -21.0
+              ],
+              "size": [
+                22.0,
+                2.0,
+                2.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "launcher_front_frame_bottom",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -11.0,
+                9.0,
+                -21.0
+              ],
+              "size": [
+                22.0,
+                2.0,
+                2.0
+              ],
+              "uv": [
+                64,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "launcher_front_frame_left",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                10.0,
+                9.0,
+                -21.0
+              ],
+              "size": [
+                2.0,
+                12.0,
+                2.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "launcher_front_frame_right",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -12.0,
+                9.0,
+                -21.0
+              ],
+              "size": [
+                2.0,
+                12.0,
+                2.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "launcher_bottom",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -10.0,
+                9.0,
+                -20.0
+              ],
+              "size": [
+                20.0,
+                2.0,
+                13.0
+              ],
+              "uv": [
+                64,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "launcher_back_panel",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -10.0,
+                11.0,
+                -8.0
+              ],
+              "size": [
+                20.0,
+                8.0,
+                2.0
+              ],
+              "uv": [
+                64,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "horizontal_divider_1",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -10.0,
+                12.35,
+                -22.2
+              ],
+              "size": [
+                20.0,
+                0.35,
+                1.0
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "horizontal_divider_2",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -10.0,
+                14.5,
+                -22.2
+              ],
+              "size": [
+                20.0,
+                0.35,
+                1.0
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "horizontal_divider_3",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -10.0,
+                16.65,
+                -22.2
+              ],
+              "size": [
+                20.0,
+                0.35,
+                1.0
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "vertical_divider_1",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -7.0,
+                10.0,
+                -22.25
+              ],
+              "size": [
+                0.3,
+                9.4,
+                1.0
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "vertical_divider_2",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5.0,
+                10.0,
+                -22.25
+              ],
+              "size": [
+                0.3,
+                9.4,
+                1.0
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "vertical_divider_3",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3.0,
+                10.0,
+                -22.25
+              ],
+              "size": [
+                0.3,
+                9.4,
+                1.0
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "vertical_divider_4",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.0,
+                10.0,
+                -22.25
+              ],
+              "size": [
+                0.3,
+                9.4,
+                1.0
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "vertical_divider_5",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.0,
+                10.0,
+                -22.25
+              ],
+              "size": [
+                0.3,
+                9.4,
+                1.0
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "vertical_divider_6",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                3.0,
+                10.0,
+                -22.25
+              ],
+              "size": [
+                0.3,
+                9.4,
+                1.0
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "vertical_divider_7",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.0,
+                10.0,
+                -22.25
+              ],
+              "size": [
+                0.3,
+                9.4,
+                1.0
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "vertical_divider_8",
+          "pivot": [
+            0,
+            16.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                7.0,
+                10.0,
+                -22.25
+              ],
+              "size": [
+                0.3,
+                9.4,
+                1.0
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "launcher"
+        },
+        {
+          "name": "handles",
+          "pivot": [
+            0,
+            12.0,
+            17.0
+          ],
+          "parent": "body"
+        },
+        {
+          "name": "left_push_handle",
+          "pivot": [
+            0,
+            12.0,
+            17.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                7.0,
+                12.0,
+                12.0
+              ],
+              "size": [
+                2.0,
+                2.0,
+                18.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "handles"
+        },
+        {
+          "name": "right_push_handle",
+          "pivot": [
+            0,
+            12.0,
+            17.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -9.0,
+                12.0,
+                12.0
+              ],
+              "size": [
+                2.0,
+                2.0,
+                18.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "handles"
+        },
+        {
+          "name": "handle_grip_bar",
+          "pivot": [
+            0,
+            12.0,
+            17.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.5,
+                13.0,
+                34.0
+              ],
+              "size": [
+                17.0,
+                1.0,
+                2.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "handles"
+        },
+        {
+          "name": "left_handle_tip",
+          "pivot": [
+            0,
+            12.0,
+            17.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                7.5,
+                12.5,
+                29.0
+              ],
+              "size": [
+                1.0,
+                1.0,
+                8.0
+              ],
+              "uv": [
+                64,
+                0
+              ]
+            }
+          ],
+          "parent": "handles"
+        },
+        {
+          "name": "right_handle_tip",
+          "pivot": [
+            0,
+            12.0,
+            17.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.5,
+                12.5,
+                29.0
+              ],
+              "size": [
+                1.0,
+                1.0,
+                8.0
+              ],
+              "uv": [
+                64,
+                0
+              ]
+            }
+          ],
+          "parent": "handles"
+        },
+        {
+          "name": "main_axle",
+          "pivot": [
+            0,
+            8.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -18.0,
+                6.5,
+                -3.0
+              ],
+              "size": [
+                36.0,
+                1.0,
+                2.0
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "body"
+        },
+        {
+          "name": "lower_cross_beam",
+          "pivot": [
+            0,
+            8.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -9.0,
+                8.0,
+                -5.0
+              ],
+              "size": [
+                18.0,
+                3.0,
+                4.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "body"
+        },
+        {
+          "name": "rear_platform",
+          "pivot": [
+            0,
+            8.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.0,
+                10.0,
+                0
+              ],
+              "size": [
+                16.0,
+                2.0,
+                12.0
+              ],
+              "uv": [
+                64,
+                0
+              ]
+            }
+          ],
+          "parent": "body"
+        },
+        {
+          "name": "left_side_rail",
+          "pivot": [
+            0,
+            8.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                8.0,
+                11.0,
+                -18.0
+              ],
+              "size": [
+                2.0,
+                3.0,
+                32.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "body"
+        },
+        {
+          "name": "right_side_rail",
+          "pivot": [
+            0,
+            8.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -10.0,
+                11.0,
+                -18.0
+              ],
+              "size": [
+                2.0,
+                3.0,
+                32.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "body"
+        },
+        {
+          "name": "rear_cross_bar",
+          "pivot": [
+            0,
+            8.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -10.0,
+                12.0,
+                12.0
+              ],
+              "size": [
+                20.0,
+                2.0,
+                3.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "body"
+        },
+        {
+          "name": "front_cross_bar",
+          "pivot": [
+            0,
+            8.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -10.0,
+                12.0,
+                -18.0
+              ],
+              "size": [
+                20.0,
+                2.0,
+                3.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "body"
+        },
+        {
+          "name": "front_platform",
+          "pivot": [
+            0,
+            8.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -9.0,
+                10.0,
+                -17.0
+              ],
+              "size": [
+                18.0,
+                2.0,
+                17.0
+              ],
+              "uv": [
+                64,
+                0
+              ]
+            }
+          ],
+          "parent": "body"
+        }
+      ]
+    }
+  ]
+}

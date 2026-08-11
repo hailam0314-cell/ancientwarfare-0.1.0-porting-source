@@ -1,0 +1,22 @@
+{
+  "key": {
+    "S": {
+      "item": "minecraft:stone"
+    },
+    "I": {
+      "tag": "forge:ingots/iron"
+    },
+    "R": {
+      "item": "ancientwarfare:rough_iron"
+    }
+  },
+  "pattern": [
+    "SIS",
+    "IRI",
+    "SIS"
+  ],
+  "required_research": "advanced_siege_warfare",
+  "result": {
+    "item": "ancientwarfare:counter_weight_unit"
+  }
+}

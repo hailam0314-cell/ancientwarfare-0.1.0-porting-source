@@ -1,0 +1,23 @@
+{
+  "key": {
+    "E": {
+      "item": "ancientwarfare:explosive_charge"
+    },
+    "B": {
+      "item": "ancientwarfare:ammo_ballista_bolt"
+    },
+    "W": {
+      "item": "ancientwarfare:treated_wood"
+    }
+  },
+  "pattern": [
+    " E ",
+    " B ",
+    " W "
+  ],
+  "required_research": "gunpowder",
+  "result": {
+    "item": "ancientwarfare:ammo_ballista_bolt_explosive",
+    "count": 4
+  }
+}

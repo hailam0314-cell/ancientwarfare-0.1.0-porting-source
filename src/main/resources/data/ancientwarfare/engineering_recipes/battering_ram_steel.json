@@ -1,0 +1,19 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:battering_ram_iron"
+    },
+    "M": {
+      "item": "ancientwarfare:tempered_iron"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MPM",
+    "MMM"
+  ],
+  "required_research": "siege_warfare",
+  "result": {
+    "item": "ancientwarfare:battering_ram_steel"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:ammo_explosive_shot_15"
+    },
+    "M": {
+      "item": "ancientwarfare:explosive_charge"
+    }
+  },
+  "pattern": [
+    " M ",
+    "MPM",
+    " M "
+  ],
+  "required_research": "gunpowder",
+  "result": {
+    "item": "ancientwarfare:ammo_explosive_shot_30",
+    "count": 4
+  }
+}

@@ -1,0 +1,25 @@
+{
+    "key":  {
+                "G":  {
+                          "item":  "ancientwarfare:iron_gear"
+                      },
+                "S":  {
+                          "item":  "ancientwarfare:iron_shaft"
+                      },
+                "B":  {
+                          "item":  "ancientwarfare:iron_bearings"
+                      },
+                "I":  {
+                          "tag":  "forge:ingots/iron"
+                      }
+            },
+    "pattern":  [
+                    "GIG",
+                    "BSB",
+                    "GIG"
+                ],
+    "required_research":  "machinery",
+    "result":  {
+                   "item":  "ancientwarfare:flywheel_controller_light"
+               }
+}

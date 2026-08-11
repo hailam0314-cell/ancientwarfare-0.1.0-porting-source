@@ -1,0 +1,28 @@
+{
+  "key": {
+    "I": {
+      "item": "ancientwarfare:fine_iron"
+    },
+    "P": {
+      "item": "ancientwarfare:powder_case"
+    },
+    "C": {
+      "item": "ancientwarfare:iron_casing"
+    },
+    "R": {
+      "item": "ancientwarfare:rough_wood"
+    },
+    "W": {
+      "item": "ancientwarfare:wooden_gear"
+    }
+  },
+  "pattern": [
+    "III",
+    "PCP",
+    "RWR"
+  ],
+  "required_research": "gunpowder",
+  "result": {
+    "item": "ancientwarfare:cannon_stand_fixed"
+  }
+}

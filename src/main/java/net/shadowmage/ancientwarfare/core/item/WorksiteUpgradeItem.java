@@ -1,0 +1,17 @@
+package net.shadowmage.ancientwarfare.core.item;
+
+import net.minecraft.world.item.Item;
+import net.shadowmage.ancientwarfare.core.common.worksite.WorksiteUpgrade;
+
+public class WorksiteUpgradeItem extends Item {
+    private final WorksiteUpgrade upgrade;
+
+    public WorksiteUpgradeItem(WorksiteUpgrade upgrade) {
+        super(new Item.Properties().stacksTo(1));
+        this.upgrade = upgrade;
+    }
+
+    public WorksiteUpgrade getUpgrade() {
+        return upgrade;
+    }
+}

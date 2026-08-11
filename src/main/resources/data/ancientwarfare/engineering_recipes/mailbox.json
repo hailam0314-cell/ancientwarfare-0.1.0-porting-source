@@ -1,0 +1,19 @@
+{
+  "key": {
+    "C": {
+      "item": "minecraft:chest"
+    },
+    "I": {
+      "tag": "forge:ingots/iron"
+    }
+  },
+  "pattern": [
+    "ICI",
+    "I I",
+    "ICI"
+  ],
+  "required_research": "navigation",
+  "result": {
+    "item": "ancientwarfare:mailbox"
+  }
+}

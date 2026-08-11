@@ -1,0 +1,20 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:ammo_canister_shot_10"
+    },
+    "M": {
+      "item": "ancientwarfare:iron_casing"
+    }
+  },
+  "pattern": [
+    " M ",
+    "MPM",
+    " M "
+  ],
+  "required_research": "gunpowder",
+  "result": {
+    "item": "ancientwarfare:ammo_canister_shot_15",
+    "count": 4
+  }
+}

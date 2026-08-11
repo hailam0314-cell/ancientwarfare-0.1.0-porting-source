@@ -1,0 +1,22 @@
+{
+  "key": {
+    "S": {
+      "item": "minecraft:string"
+    },
+    "W": {
+      "item": "ancientwarfare:treated_wood"
+    },
+    "T": {
+      "item": "ancientwarfare:iron_shaft"
+    }
+  },
+  "pattern": [
+    "SWS",
+    "WTW",
+    "SWS"
+  ],
+  "required_research": "ballistics",
+  "result": {
+    "item": "ancientwarfare:torsion_unit"
+  }
+}

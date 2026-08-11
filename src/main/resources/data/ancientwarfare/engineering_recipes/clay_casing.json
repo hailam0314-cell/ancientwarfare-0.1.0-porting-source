@@ -1,0 +1,17 @@
+{
+  "key": {
+    "C": {
+      "item": "minecraft:clay_ball"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "C C",
+    "CCC"
+  ],
+  "required_research": "ballistics",
+  "result": {
+    "item": "ancientwarfare:clay_casing",
+    "count": 4
+  }
+}

@@ -1,0 +1,19 @@
+{
+    "key":  {
+                "S":  {
+                          "item":  "ancientwarfare:iron_shaft"
+                      },
+                "G":  {
+                          "item":  "ancientwarfare:iron_gear"
+                      }
+            },
+    "pattern":  [
+                    "S  ",
+                    "S  ",
+                    "G  "
+                ],
+    "required_research":  "machinery",
+    "result":  {
+                   "item":  "ancientwarfare:torque_shaft_medium"
+               }
+}

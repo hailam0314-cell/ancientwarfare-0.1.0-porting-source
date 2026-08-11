@@ -1,0 +1,19 @@
+﻿{
+    "key":  {
+                "S":  {
+                          "item":  "minecraft:stick"
+                      },
+                "M":  {
+                          "item":  "minecraft:diamond"
+                      }
+            },
+    "pattern":  [
+                    " MM",
+                    " SM",
+                    "S  "
+                ],
+    "required_research":  "leadership",
+    "result":  {
+                   "item":  "ancientwarfare:diamond_halberd"
+               }
+}

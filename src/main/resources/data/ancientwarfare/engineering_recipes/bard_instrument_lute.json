@@ -1,0 +1,17 @@
+{
+  "key": {
+    "P": { "tag": "minecraft:planks" },
+    "S": { "item": "minecraft:stick" },
+    "I": { "tag": "forge:ingots/iron" }
+  },
+  "pattern": [
+    "  S",
+    "PI ",
+    "PP "
+  ],
+  "required_research": "leadership",
+  "result": {
+    "item": "ancientwarfare:bard_instrument",
+    "tag": { "instrument": "lute" }
+  }
+}

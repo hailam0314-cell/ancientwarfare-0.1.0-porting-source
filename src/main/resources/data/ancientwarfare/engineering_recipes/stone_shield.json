@@ -1,0 +1,19 @@
+﻿{
+    "key":  {
+                "M":  {
+                          "tag":  "minecraft:stone_tool_materials"
+                      },
+                "H":  {
+                          "tag":  "forge:ingots/iron"
+                      }
+            },
+    "pattern":  [
+                    "MHM",
+                    "MMM",
+                    " M "
+                ],
+    "required_research":  "leadership",
+    "result":  {
+                   "item":  "ancientwarfare:stone_shield"
+               }
+}

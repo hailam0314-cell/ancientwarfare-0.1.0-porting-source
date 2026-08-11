@@ -1,0 +1,876 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.ancientwarfare.battering_ram",
+        "texture_width": 256,
+        "texture_height": 64,
+        "visible_bounds_width": 5,
+        "visible_bounds_height": 3,
+        "visible_bounds_offset": [
+          0,
+          0.875,
+          0.4375
+        ]
+      },
+      "bones": [
+        {
+          "name": "a07b1d3d-dfaf-4547-9d1a-a703c1f37001",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "deck",
+          "pivot": [
+            0,
+            6,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -12,
+                6,
+                -18
+              ],
+              "size": [
+                24,
+                2,
+                36
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37001"
+        },
+        {
+          "name": "left_side_beam",
+          "pivot": [
+            0,
+            8,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                10,
+                8,
+                -20
+              ],
+              "size": [
+                3,
+                3,
+                39
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37001"
+        },
+        {
+          "name": "right_side_beam",
+          "pivot": [
+            0,
+            8,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -13,
+                8,
+                -20
+              ],
+              "size": [
+                3,
+                3,
+                39
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37001"
+        },
+        {
+          "name": "front_cross_beam",
+          "pivot": [
+            0,
+            8,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -14,
+                8,
+                -20
+              ],
+              "size": [
+                28,
+                3,
+                3
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37001"
+        },
+        {
+          "name": "rear_cross_beam",
+          "pivot": [
+            0,
+            8,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -14,
+                8,
+                16
+              ],
+              "size": [
+                28,
+                3,
+                3
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37001"
+        },
+        {
+          "name": "left_side_plate",
+          "pivot": [
+            12,
+            12,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                11.25,
+                12,
+                -15
+              ],
+              "size": [
+                1,
+                7,
+                25
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37001"
+        },
+        {
+          "name": "right_side_plate",
+          "pivot": [
+            -12,
+            12,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -12.25,
+                12,
+                -15
+              ],
+              "size": [
+                1,
+                7,
+                25
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37001"
+        },
+        {
+          "name": "a07b1d3d-dfaf-4547-9d1a-a703c1f37002",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "front_axle",
+          "pivot": [
+            0,
+            5,
+            -13
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -18,
+                4.5,
+                -14
+              ],
+              "size": [
+                36,
+                1.5,
+                2
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37002"
+        },
+        {
+          "name": "rear_axle",
+          "pivot": [
+            0,
+            5,
+            12
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -18,
+                4.5,
+                11
+              ],
+              "size": [
+                36,
+                1.5,
+                2
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37002"
+        },
+        {
+          "name": "a07b1d3d-dfaf-4547-9d1a-a703c1f37108",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "front_left_wheel",
+          "pivot": [
+            16,
+            5,
+            -13
+          ],
+          "cubes": [
+            {
+              "origin": [
+                14,
+                1,
+                -17
+              ],
+              "size": [
+                4,
+                8,
+                8
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37108"
+        },
+        {
+          "name": "a07b1d3d-dfaf-4547-9d1a-a703c1f37109",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "front_right_wheel",
+          "pivot": [
+            -16,
+            5,
+            -13
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -18,
+                1,
+                -17
+              ],
+              "size": [
+                4,
+                8,
+                8
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37109"
+        },
+        {
+          "name": "a07b1d3d-dfaf-4547-9d1a-a703c1f37110",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "rear_left_wheel",
+          "pivot": [
+            16,
+            5,
+            12
+          ],
+          "cubes": [
+            {
+              "origin": [
+                14,
+                1,
+                8
+              ],
+              "size": [
+                4,
+                8,
+                8
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37110"
+        },
+        {
+          "name": "a07b1d3d-dfaf-4547-9d1a-a703c1f37111",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "rear_right_wheel",
+          "pivot": [
+            -16,
+            5,
+            12
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -18,
+                1,
+                8
+              ],
+              "size": [
+                4,
+                8,
+                8
+              ],
+              "uv": [
+                128,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37111"
+        },
+        {
+          "name": "a07b1d3d-dfaf-4547-9d1a-a703c1f37003",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "front_left_post",
+          "pivot": [
+            9.5,
+            8,
+            -11.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                8,
+                8,
+                -13
+              ],
+              "size": [
+                3,
+                17,
+                3
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37003"
+        },
+        {
+          "name": "front_right_post",
+          "pivot": [
+            -9.5,
+            8,
+            -11.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -11,
+                8,
+                -13
+              ],
+              "size": [
+                3,
+                17,
+                3
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37003"
+        },
+        {
+          "name": "rear_left_post",
+          "pivot": [
+            9.5,
+            8,
+            7.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                8,
+                8,
+                6
+              ],
+              "size": [
+                3,
+                17,
+                3
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37003"
+        },
+        {
+          "name": "rear_right_post",
+          "pivot": [
+            -9.5,
+            8,
+            7.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -11,
+                8,
+                6
+              ],
+              "size": [
+                3,
+                17,
+                3
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37003"
+        },
+        {
+          "name": "left_roof_beam",
+          "pivot": [
+            0,
+            24,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                8,
+                24,
+                -15
+              ],
+              "size": [
+                3,
+                3,
+                26
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37003"
+        },
+        {
+          "name": "right_roof_beam",
+          "pivot": [
+            0,
+            24,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -11,
+                24,
+                -15
+              ],
+              "size": [
+                3,
+                3,
+                26
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37003"
+        },
+        {
+          "name": "front_roof_crossbar",
+          "pivot": [
+            0,
+            24,
+            -13.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -12,
+                24,
+                -15
+              ],
+              "size": [
+                24,
+                3,
+                3
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37003"
+        },
+        {
+          "name": "rear_roof_crossbar",
+          "pivot": [
+            0,
+            24,
+            9.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -12,
+                24,
+                8
+              ],
+              "size": [
+                24,
+                3,
+                3
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37003"
+        },
+        {
+          "name": "a07b1d3d-dfaf-4547-9d1a-a703c1f37004",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "ram_log",
+          "pivot": [
+            0,
+            16,
+            -5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                13,
+                -21
+              ],
+              "size": [
+                8,
+                6,
+                35
+              ],
+              "uv": [
+                64,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37004"
+        },
+        {
+          "name": "front_sling_left",
+          "pivot": [
+            0,
+            24,
+            -13
+          ],
+          "cubes": [
+            {
+              "origin": [
+                3,
+                19,
+                -14
+              ],
+              "size": [
+                1,
+                6,
+                2
+              ],
+              "uv": [
+                192,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37004"
+        },
+        {
+          "name": "front_sling_right",
+          "pivot": [
+            0,
+            24,
+            -13
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                19,
+                -14
+              ],
+              "size": [
+                1,
+                6,
+                2
+              ],
+              "uv": [
+                192,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37004"
+        },
+        {
+          "name": "rear_sling_left",
+          "pivot": [
+            0,
+            24,
+            6
+          ],
+          "cubes": [
+            {
+              "origin": [
+                3,
+                19,
+                5
+              ],
+              "size": [
+                1,
+                6,
+                2
+              ],
+              "uv": [
+                192,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37004"
+        },
+        {
+          "name": "rear_sling_right",
+          "pivot": [
+            0,
+            24,
+            6
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                19,
+                5
+              ],
+              "size": [
+                1,
+                6,
+                2
+              ],
+              "uv": [
+                192,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37004"
+        },
+        {
+          "name": "a07b1d3d-dfaf-4547-9d1a-a703c1f37005",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "left_push_handle",
+          "pivot": [
+            0,
+            10,
+            18
+          ],
+          "cubes": [
+            {
+              "origin": [
+                6,
+                9,
+                17
+              ],
+              "size": [
+                2,
+                3,
+                17
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37005"
+        },
+        {
+          "name": "right_push_handle",
+          "pivot": [
+            0,
+            10,
+            18
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                9,
+                17
+              ],
+              "size": [
+                2,
+                3,
+                17
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37005"
+        },
+        {
+          "name": "handle_grip",
+          "pivot": [
+            0,
+            10,
+            33
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -9,
+                10,
+                32
+              ],
+              "size": [
+                18,
+                2,
+                3
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "a07b1d3d-dfaf-4547-9d1a-a703c1f37005"
+        }
+      ]
+    }
+  ]
+}

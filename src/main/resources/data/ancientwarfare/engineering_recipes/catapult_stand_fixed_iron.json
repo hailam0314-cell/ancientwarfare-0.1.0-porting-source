@@ -1,0 +1,19 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:catapult_stand_fixed_iron_band_2"
+    },
+    "M": {
+      "item": "ancientwarfare:iron_core_wood"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MPM",
+    "MMM"
+  ],
+  "required_research": "siege_warfare",
+  "result": {
+    "item": "ancientwarfare:catapult_stand_fixed_iron"
+  }
+}

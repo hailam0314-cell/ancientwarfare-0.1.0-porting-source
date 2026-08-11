@@ -1,0 +1,19 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:trebuchet_mobile_iron_band_1"
+    },
+    "M": {
+      "item": "ancientwarfare:fine_iron"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MPM",
+    "MMM"
+  ],
+  "required_research": "advanced_siege_warfare",
+  "result": {
+    "item": "ancientwarfare:trebuchet_mobile_iron_band_2"
+  }
+}

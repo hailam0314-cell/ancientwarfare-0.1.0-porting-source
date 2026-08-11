@@ -1,0 +1,20 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:ammo_pebble_shot_10"
+    },
+    "M": {
+      "item": "minecraft:gravel"
+    }
+  },
+  "pattern": [
+    " M ",
+    "MPM",
+    " M "
+  ],
+  "required_research": "siege_warfare",
+  "result": {
+    "item": "ancientwarfare:ammo_pebble_shot_15",
+    "count": 4
+  }
+}

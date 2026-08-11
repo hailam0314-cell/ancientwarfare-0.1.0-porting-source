@@ -1,0 +1,20 @@
+{
+  "key": {
+    "W": {
+      "item": "ancientwarfare:rough_wood"
+    },
+    "C": {
+      "item": "minecraft:charcoal"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "CWC",
+    "CCC"
+  ],
+  "required_research": "machinery",
+  "result": {
+    "item": "ancientwarfare:treated_wood",
+    "count": 4
+  }
+}

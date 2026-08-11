@@ -1,0 +1,19 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:cannon_stand_fixed_iron"
+    },
+    "M": {
+      "item": "ancientwarfare:tempered_iron"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MPM",
+    "MMM"
+  ],
+  "required_research": "gunpowder",
+  "result": {
+    "item": "ancientwarfare:cannon_stand_fixed_steel"
+  }
+}

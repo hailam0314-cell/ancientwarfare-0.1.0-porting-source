@@ -1,0 +1,25 @@
+{
+    "key":  {
+                "G":  {
+                          "item":  "ancientwarfare:iron_gear"
+                      },
+                "T":  {
+                          "item":  "minecraft:crafting_table"
+                      },
+                "P":  {
+                          "tag":  "minecraft:planks"
+                      },
+                "C":  {
+                          "item":  "minecraft:chest"
+                      }
+            },
+    "pattern":  [
+                    "PPP",
+                    "GCG",
+                    "PTP"
+                ],
+    "required_research":  "mass_production",
+    "result":  {
+                   "item":  "ancientwarfare:warehouse_crafting"
+               }
+}

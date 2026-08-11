@@ -1,0 +1,25 @@
+{
+    "key":  {
+                "G":  {
+                          "item":  "ancientwarfare:wooden_gear"
+                      },
+                "W":  {
+                          "item":  "minecraft:fishing_rod"
+                      },
+                "P":  {
+                          "tag":  "minecraft:planks"
+                      },
+                "C":  {
+                          "item":  "minecraft:chest"
+                      }
+            },
+    "pattern":  [
+                    "PPP",
+                    "GWG",
+                    "PCP"
+                ],
+    "required_research":  "fishing",
+    "result":  {
+                   "item":  "ancientwarfare:fish_farm"
+               }
+}

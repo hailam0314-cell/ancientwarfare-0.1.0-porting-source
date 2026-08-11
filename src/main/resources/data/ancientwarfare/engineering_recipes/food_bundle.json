@@ -1,0 +1,25 @@
+﻿{
+    "key":  {
+                "B":  {
+                          "item":  "minecraft:bread"
+                      },
+                "M":  {
+                          "item":  "minecraft:cooked_beef"
+                      },
+                "W":  {
+                          "item":  "minecraft:wheat"
+                      },
+                "S":  {
+                          "item":  "minecraft:string"
+                      }
+            },
+    "pattern":  [
+                    "BMB",
+                    "WSW",
+                    "BMB"
+                ],
+    "required_research":  "leadership",
+    "result":  {
+                   "item":  "ancientwarfare:food_bundle"
+               }
+}

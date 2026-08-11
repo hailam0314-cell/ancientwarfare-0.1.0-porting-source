@@ -1,0 +1,20 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:ammo_iron_shot_10"
+    },
+    "M": {
+      "item": "ancientwarfare:rough_iron"
+    }
+  },
+  "pattern": [
+    " M ",
+    "MPM",
+    " M "
+  ],
+  "required_research": "gunpowder",
+  "result": {
+    "item": "ancientwarfare:ammo_iron_shot_15",
+    "count": 4
+  }
+}

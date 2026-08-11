@@ -1,0 +1,23 @@
+{
+  "key": {
+    "I": {
+      "item": "ancientwarfare:rough_iron"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "W": {
+      "item": "ancientwarfare:treated_wood"
+    }
+  },
+  "pattern": [
+    " I ",
+    " S ",
+    " W "
+  ],
+  "required_research": "advanced_siege_warfare",
+  "result": {
+    "item": "ancientwarfare:ammo_ballista_bolt_iron",
+    "count": 4
+  }
+}

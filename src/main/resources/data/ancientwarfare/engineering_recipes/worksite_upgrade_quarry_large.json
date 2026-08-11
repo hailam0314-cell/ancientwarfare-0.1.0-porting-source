@@ -1,0 +1,19 @@
+{
+    "key":  {
+                "S":  {
+                          "item":  "ancientwarfare:steel_ingot"
+                      },
+                "G":  {
+                          "item":  "ancientwarfare:steel_gear"
+                      }
+            },
+    "pattern":  [
+                    " S ",
+                    "SGS",
+                    " S "
+                ],
+    "required_research":  "mass_production",
+    "result":  {
+                   "item":  "ancientwarfare:worksite_upgrade_quarry_large"
+               }
+}

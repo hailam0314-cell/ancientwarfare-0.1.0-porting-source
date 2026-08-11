@@ -1,0 +1,22 @@
+{
+    "key":  {
+                "M":  {
+                          "tag":  "minecraft:planks"
+                      },
+                "S":  {
+                          "item":  "minecraft:stick"
+                      },
+                "F":  {
+                          "item":  "minecraft:feather"
+                      }
+            },
+    "pattern":  [
+                    "  F",
+                    " S ",
+                    "M  "
+                ],
+    "required_research":  "engineering",
+    "result":  {
+                   "item":  "ancientwarfare:wooden_quill"
+               }
+}

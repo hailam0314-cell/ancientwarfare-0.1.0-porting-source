@@ -1,0 +1,19 @@
+{
+    "key":  {
+                "G":  {
+                          "item":  "ancientwarfare:iron_gear"
+                      },
+                "I":  {
+                          "tag":  "forge:ingots/iron"
+                      }
+            },
+    "pattern":  [
+                    " I ",
+                    "IGI",
+                    " I "
+                ],
+    "required_research":  "machinery",
+    "result":  {
+                   "item":  "ancientwarfare:worksite_upgrade_size_large"
+               }
+}

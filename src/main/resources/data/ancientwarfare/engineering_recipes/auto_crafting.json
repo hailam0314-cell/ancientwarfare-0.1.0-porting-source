@@ -1,0 +1,16 @@
+{
+  "key": {
+    "G": { "item": "ancientwarfare:wooden_gear" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "W": { "item": "minecraft:crafting_table" },
+    "C": { "item": "minecraft:chest" },
+    "P": { "tag": "minecraft:planks" }
+  },
+  "pattern": [
+    "PCP",
+    "GWG",
+    "PIP"
+  ],
+  "required_research": "mass_production",
+  "result": { "item": "ancientwarfare:auto_crafting" }
+}

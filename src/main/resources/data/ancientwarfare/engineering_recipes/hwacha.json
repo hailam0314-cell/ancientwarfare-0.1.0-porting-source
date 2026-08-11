@@ -1,0 +1,28 @@
+{
+  "key": {
+    "R": {
+      "item": "ancientwarfare:rocket_charge"
+    },
+    "P": {
+      "item": "ancientwarfare:powder_case"
+    },
+    "C": {
+      "item": "ancientwarfare:equipment_bay"
+    },
+    "M": {
+      "item": "ancientwarfare:mobility_unit"
+    },
+    "W": {
+      "item": "ancientwarfare:iron_gear"
+    }
+  },
+  "pattern": [
+    "RRR",
+    "PCP",
+    "MWM"
+  ],
+  "required_research": "rocketry",
+  "result": {
+    "item": "ancientwarfare:hwacha"
+  }
+}

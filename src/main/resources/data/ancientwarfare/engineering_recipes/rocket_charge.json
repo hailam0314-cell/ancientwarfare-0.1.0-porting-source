@@ -1,0 +1,23 @@
+{
+  "key": {
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "G": {
+      "item": "minecraft:gunpowder"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "PGP",
+    "GSG",
+    "PGP"
+  ],
+  "required_research": "rocketry",
+  "result": {
+    "item": "ancientwarfare:rocket_charge",
+    "count": 4
+  }
+}

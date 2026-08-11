@@ -1,0 +1,22 @@
+{
+  "key": {
+    "T": {
+      "item": "ancientwarfare:treated_wood"
+    },
+    "A": {
+      "item": "ancientwarfare:torsion_unit"
+    },
+    "B": {
+      "item": "ancientwarfare:turret_components"
+    }
+  },
+  "pattern": [
+    " T ",
+    "TAT",
+    "BTB"
+  ],
+  "required_research": "advanced_siege_warfare",
+  "result": {
+    "item": "ancientwarfare:catapult_turret_stand"
+  }
+}

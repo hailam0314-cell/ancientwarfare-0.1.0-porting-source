@@ -1,0 +1,1180 @@
+{
+    "pools":  [
+                  {
+                      "name":  "main",
+                      "rolls":  3,
+                      "entries":  [
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "protection",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:protection\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:protection\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:protection\",lvl:3s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.2
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:protection\",lvl:4s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.15
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "fire_protection",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:fire_protection\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:fire_protection\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:fire_protection\",lvl:3s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.2
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:fire_protection\",lvl:4s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.15
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "feather_falling",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:feather_falling\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:feather_falling\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:feather_falling\",lvl:3s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.2
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:feather_falling\",lvl:4s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.15
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "blast_protection",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:blast_protection\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:blast_protection\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:blast_protection\",lvl:3s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.2
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:blast_protection\",lvl:4s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.15
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "projectile_protection",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:projectile_protection\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:projectile_protection\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:projectile_protection\",lvl:3s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.2
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:projectile_protection\",lvl:4s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.15
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "respiration",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:respiration\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:respiration\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:respiration\",lvl:3s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.2
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "aqua_affinity",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:aqua_affinity\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "thorns",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:thorns\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:thorns\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:thorns\",lvl:3s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.2
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "depth_strider",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:depth_strider\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:depth_strider\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:depth_strider\",lvl:3s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.2
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "sharpness",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:sharpness\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:sharpness\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:sharpness\",lvl:3s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.2
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:sharpness\",lvl:4s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.15
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:sharpness\",lvl:5s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.1
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "smite",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:smite\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:smite\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:smite\",lvl:3s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.2
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:smite\",lvl:4s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.15
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:smite\",lvl:5s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.1
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "bane_of_arthropods",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:bane_of_arthropods\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:bane_of_arthropods\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:bane_of_arthropods\",lvl:3s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.2
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:bane_of_arthropods\",lvl:4s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.15
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:bane_of_arthropods\",lvl:5s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.1
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "knockback",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:knockback\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:knockback\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "fire_aspect",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:fire_aspect\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:fire_aspect\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "efficiency",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:efficiency\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:efficiency\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:efficiency\",lvl:3s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.2
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:efficiency\",lvl:4s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.15
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:efficiency\",lvl:5s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.1
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "unbreaking",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:unbreaking\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:unbreaking\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:unbreaking\",lvl:3s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.2
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "power",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:power\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:power\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:power\",lvl:3s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.2
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:power\",lvl:4s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.15
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:power\",lvl:5s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.1
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "punch",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:punch\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:punch\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "flame",
+                                          "weight":  5,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:flame\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "frost_walker",
+                                          "weight":  1,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:frost_walker\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:frost_walker\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.2
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "binding_curse",
+                                          "weight":  1,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:binding_curse\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "looting",
+                                          "weight":  1,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:looting\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:looting\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:looting\",lvl:3s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.15
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "sweeping",
+                                          "weight":  1,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:sweeping\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:sweeping\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:sweeping\",lvl:3s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.15
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "silk_touch",
+                                          "weight":  1,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:silk_touch\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "fortune",
+                                          "weight":  1,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:fortune\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:fortune\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:fortune\",lvl:3s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.2
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "infinity",
+                                          "weight":  1,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:infinity\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "luck_of_the_sea",
+                                          "weight":  1,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:luck_of_the_sea\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:luck_of_the_sea\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:luck_of_the_sea\",lvl:3s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.2
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "lure",
+                                          "weight":  1,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:lure\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:lure\",lvl:2s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.3
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:lure\",lvl:3s}]}",
+                                                                "conditions":  [
+                                                                                   {
+                                                                                       "condition":  "minecraft:random_chance",
+                                                                                       "chance":  0.2
+                                                                                   }
+                                                                               ]
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "mending",
+                                          "weight":  1,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:mending\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "name":  "minecraft:enchanted_book",
+                                          "entryName":  "vanishing_curse",
+                                          "weight":  1,
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_nbt",
+                                                                "tag":  "{StoredEnchantments:[{id:\"minecraft:vanishing_curse\",lvl:1s}]}"
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:enchant_with_levels",
+                                                                "levels":  {
+                                                                               "min":  15,
+                                                                               "max":  35,
+                                                                               "type":  "minecraft:uniform"
+                                                                           }
+                                                            }
+                                                        ]
+                                      }
+                                  ]
+                  }
+              ]
+}

@@ -1,0 +1,19 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:transport_boat_iron"
+    },
+    "M": {
+      "item": "ancientwarfare:tempered_iron"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MPM",
+    "MMM"
+  ],
+  "required_research": "seafaring",
+  "result": {
+    "item": "ancientwarfare:transport_boat_steel"
+  }
+}

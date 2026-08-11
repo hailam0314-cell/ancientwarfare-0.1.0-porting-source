@@ -1,0 +1,16 @@
+{
+  "key": {
+    "S": { "item": "minecraft:string" },
+    "T": { "item": "minecraft:stick" }
+  },
+  "pattern": [
+    "TT ",
+    "SST",
+    "TT "
+  ],
+  "required_research": "leadership",
+  "result": {
+    "item": "ancientwarfare:bard_instrument",
+    "tag": { "instrument": "harp" }
+  }
+}

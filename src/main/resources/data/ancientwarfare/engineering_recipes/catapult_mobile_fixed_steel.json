@@ -1,0 +1,19 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:catapult_mobile_fixed_iron"
+    },
+    "M": {
+      "item": "ancientwarfare:tempered_iron"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MPM",
+    "MMM"
+  ],
+  "required_research": "siege_warfare",
+  "result": {
+    "item": "ancientwarfare:catapult_mobile_fixed_steel"
+  }
+}

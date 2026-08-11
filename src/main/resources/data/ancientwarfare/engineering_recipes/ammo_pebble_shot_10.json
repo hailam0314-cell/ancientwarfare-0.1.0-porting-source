@@ -1,0 +1,20 @@
+{
+  "key": {
+    "G": {
+      "item": "minecraft:gravel"
+    },
+    "C": {
+      "item": "ancientwarfare:clay_casing"
+    }
+  },
+  "pattern": [
+    " G ",
+    "GCG",
+    " G "
+  ],
+  "required_research": "siege_warfare",
+  "result": {
+    "item": "ancientwarfare:ammo_pebble_shot_10",
+    "count": 4
+  }
+}

@@ -1,0 +1,22 @@
+{
+    "key":  {
+                "G":  {
+                          "item":  "minecraft:glass_pane"
+                      },
+                "P":  {
+                          "tag":  "minecraft:planks"
+                      },
+                "B":  {
+                          "item":  "minecraft:book"
+                      }
+            },
+    "pattern":  [
+                    "PGP",
+                    "PBP",
+                    "PPP"
+                ],
+    "required_research":  "trade",
+    "result":  {
+                   "item":  "ancientwarfare:warehouse_stock_viewer"
+               }
+}

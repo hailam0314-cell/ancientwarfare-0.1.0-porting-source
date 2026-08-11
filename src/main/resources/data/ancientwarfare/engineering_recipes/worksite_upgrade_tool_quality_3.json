@@ -1,0 +1,25 @@
+{
+    "key":  {
+                "D":  {
+                          "item":  "minecraft:diamond"
+                      },
+                "S":  {
+                          "item":  "ancientwarfare:steel_ingot"
+                      },
+                "G":  {
+                          "item":  "ancientwarfare:steel_gear"
+                      },
+                "T":  {
+                          "item":  "minecraft:diamond_pickaxe"
+                      }
+            },
+    "pattern":  [
+                    "DSD",
+                    "GTG",
+                    "DSD"
+                ],
+    "required_research":  "mass_production",
+    "result":  {
+                   "item":  "ancientwarfare:worksite_upgrade_tool_quality_3"
+               }
+}

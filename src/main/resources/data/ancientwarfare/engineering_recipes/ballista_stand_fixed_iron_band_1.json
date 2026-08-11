@@ -1,0 +1,19 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:ballista_stand_fixed"
+    },
+    "M": {
+      "item": "ancientwarfare:ironshod_wood"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MPM",
+    "MMM"
+  ],
+  "required_research": "siege_warfare",
+  "result": {
+    "item": "ancientwarfare:ballista_stand_fixed_iron_band_1"
+  }
+}

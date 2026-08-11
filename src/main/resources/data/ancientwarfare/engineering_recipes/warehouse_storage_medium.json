@@ -1,0 +1,19 @@
+{
+    "key":  {
+                "S":  {
+                          "item":  "ancientwarfare:warehouse_storage_small"
+                      },
+                "I":  {
+                          "tag":  "forge:ingots/iron"
+                      }
+            },
+    "pattern":  [
+                    "III",
+                    "ISI",
+                    "III"
+                ],
+    "required_research":  "trade",
+    "result":  {
+                   "item":  "ancientwarfare:warehouse_storage_medium"
+               }
+}

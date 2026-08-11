@@ -1,0 +1,22 @@
+{
+  "key": {
+    "B": {
+      "item": "ancientwarfare:iron_bearings"
+    },
+    "W": {
+      "item": "ancientwarfare:treated_wood"
+    },
+    "S": {
+      "item": "ancientwarfare:iron_shaft"
+    }
+  },
+  "pattern": [
+    "BWB",
+    "WSW",
+    "BWB"
+  ],
+  "required_research": "the_wheel",
+  "result": {
+    "item": "ancientwarfare:mobility_unit"
+  }
+}

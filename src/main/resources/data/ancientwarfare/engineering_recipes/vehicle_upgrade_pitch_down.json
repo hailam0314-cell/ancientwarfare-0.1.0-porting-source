@@ -1,0 +1,19 @@
+{
+  "key": {
+    "W": {
+      "item": "ancientwarfare:turret_components"
+    },
+    "T": {
+      "item": "ancientwarfare:fine_iron"
+    }
+  },
+  "pattern": [
+    "W  ",
+    "WTW",
+    "  W"
+  ],
+  "required_research": "machinery",
+  "result": {
+    "item": "ancientwarfare:vehicle_upgrade_pitch_down"
+  }
+}

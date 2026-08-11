@@ -1,0 +1,19 @@
+{
+  "key": {
+    "T": {
+      "item": "ancientwarfare:treated_wood"
+    },
+    "C": {
+      "item": "minecraft:chest"
+    }
+  },
+  "pattern": [
+    "TCT",
+    "C C",
+    "TCT"
+  ],
+  "required_research": "machinery",
+  "result": {
+    "item": "ancientwarfare:equipment_bay"
+  }
+}

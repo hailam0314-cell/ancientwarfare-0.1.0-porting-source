@@ -1,0 +1,19 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:catapult_boat"
+    },
+    "M": {
+      "item": "ancientwarfare:ironshod_wood"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MPM",
+    "MMM"
+  ],
+  "required_research": "naval_warfare",
+  "result": {
+    "item": "ancientwarfare:catapult_boat_iron_band_1"
+  }
+}

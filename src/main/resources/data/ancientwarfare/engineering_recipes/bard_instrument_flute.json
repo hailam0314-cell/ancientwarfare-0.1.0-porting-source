@@ -1,0 +1,16 @@
+{
+  "key": {
+    "S": { "item": "minecraft:stick" },
+    "I": { "tag": "forge:ingots/iron" }
+  },
+  "pattern": [
+    "  S",
+    " S ",
+    "I  "
+  ],
+  "required_research": "leadership",
+  "result": {
+    "item": "ancientwarfare:bard_instrument",
+    "tag": { "instrument": "flute" }
+  }
+}

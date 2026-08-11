@@ -1,0 +1,20 @@
+{
+  "key": {
+    "W": {
+      "item": "ancientwarfare:treated_wood"
+    },
+    "I": {
+      "item": "minecraft:iron_nugget"
+    }
+  },
+  "pattern": [
+    "III",
+    "IWI",
+    "III"
+  ],
+  "required_research": "machinery",
+  "result": {
+    "item": "ancientwarfare:ironshod_wood",
+    "count": 4
+  }
+}

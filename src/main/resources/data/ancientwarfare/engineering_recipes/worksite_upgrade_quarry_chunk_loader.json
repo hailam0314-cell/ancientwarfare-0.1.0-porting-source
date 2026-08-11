@@ -1,0 +1,22 @@
+{
+    "key":  {
+                "G":  {
+                          "item":  "ancientwarfare:steel_gear"
+                      },
+                "R":  {
+                          "item":  "minecraft:redstone_block"
+                      },
+                "P":  {
+                          "item":  "minecraft:ender_eye"
+                      }
+            },
+    "pattern":  [
+                    "RGR",
+                    "GPG",
+                    "RGR"
+                ],
+    "required_research":  "mass_production",
+    "result":  {
+                   "item":  "ancientwarfare:worksite_upgrade_quarry_chunk_loader"
+               }
+}

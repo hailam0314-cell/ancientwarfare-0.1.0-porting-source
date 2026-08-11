@@ -1,0 +1,22 @@
+{
+    "key":  {
+                "G":  {
+                          "item":  "ancientwarfare:wooden_gear"
+                      },
+                "S":  {
+                          "item":  "ancientwarfare:wooden_shaft"
+                      },
+                "B":  {
+                          "item":  "ancientwarfare:wooden_bearings"
+                      }
+            },
+    "pattern":  [
+                    "SBS",
+                    "BGG",
+                    "SBS"
+                ],
+    "required_research":  "the_wheel",
+    "result":  {
+                   "item":  "ancientwarfare:torque_distributor_light"
+               }
+}

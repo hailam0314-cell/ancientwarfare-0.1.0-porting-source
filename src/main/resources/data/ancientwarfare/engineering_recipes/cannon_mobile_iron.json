@@ -1,0 +1,19 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:cannon_mobile_iron_band_2"
+    },
+    "M": {
+      "item": "ancientwarfare:iron_core_wood"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MPM",
+    "MMM"
+  ],
+  "required_research": "gunpowder",
+  "result": {
+    "item": "ancientwarfare:cannon_mobile_iron"
+  }
+}

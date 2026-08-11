@@ -1,0 +1,14 @@
+{
+  "key": {
+    "D": { "item": "minecraft:black_dye" },
+    "P": { "item": "minecraft:paper" },
+    "W": { "tag": "minecraft:planks" }
+  },
+  "pattern": [
+    "D  ",
+    "P  ",
+    "W  "
+  ],
+  "required_research": "leadership",
+  "result": { "item": "ancientwarfare:upkeep_order" }
+}

@@ -1,0 +1,255 @@
+{
+  "type": "manual_content",
+  "lang": "en_US",
+  "category": "npcs",
+  "content": [
+    {
+      "content_type": "heading",
+      "text": "NPC System",
+      "level": 1
+    },
+    {
+      "content_type": "text",
+      "text": "Ancient Warfare NPCs are divided into player-owned NPCs and faction NPCs. Player-owned NPCs can work, fight, trade, carry items, perform music, heal allies, and operate future siege machines. Faction NPCs represent hostile or neutral groups with their own skins, equipment, roles, and traders."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:npc_spawner"
+    },
+    {
+      "content_type": "heading",
+      "text": "NPC Spawner Items",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "NPC spawner items place NPCs into the world. The Ancient Warfare NPC creative tab contains player-owned NPC spawners and faction NPC spawners. NPC spawners preserve important data when created from an existing NPC, including held equipment, weapon or tool, skin, model type, and other saved settings."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:worker_npc_spawn_egg"
+    },
+    {
+      "content_type": "heading",
+      "text": "Workers",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Workers are general labor NPCs. Their job is selected by giving them the appropriate tool rather than by using separate permanent worker types. A pickaxe makes a miner, a hoe or farming tool supports farming work, an axe supports lumber work, and research or crafting equipment supports research and crafting roles. Put work-related orders in the order slots and food orders in the food slot. Workers can inject work energy into automation blocks."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:combat_npc_spawn_egg"
+    },
+    {
+      "content_type": "heading",
+      "text": "Combat NPCs",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Combat NPCs are separate from workers. Their held weapon determines their combat role. A melee weapon makes a soldier, a bow makes an archer, command equipment can create commander behavior, and a glass bottle creates a medic. Some NPCs can use shields defensively, raising them against incoming ranged attacks and lowering them again for melee."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:wooden_command_baton"
+    },
+    {
+      "content_type": "heading",
+      "text": "Command Baton",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Command Baton selects and commands player-owned NPCs. Right-click an owned NPC to select or deselect it. Sneak-right-click cycles command mode. Depending on mode, right-clicking a block or target sends move, attack, mount, set home, clear home, or clear command orders. Mount mode allows selected owned soldiers to mount suitable horses and fight as cavalry."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:work_order"
+    },
+    {
+      "content_type": "heading",
+      "text": "Work Orders",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Work Orders hold manual work points. Aim at a block and press Z to add a point. Right-click the order to view saved points. Workers can use these points for selected work targets. Many workstations can also be used without a Work Order by assigning a worker to the workstation."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:routing_order"
+    },
+    {
+      "content_type": "heading",
+      "text": "Routing Orders",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Routing Orders are used by couriers. Aim at an inventory side and press Z to add a route point. The order GUI lists route points and supports scrolling for longer routes. Couriers use the route to move items between inventories, workstations, warehouses, and other logistics blocks."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:trade_order"
+    },
+    {
+      "content_type": "heading",
+      "text": "Trade Orders",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Trade Orders configure trades for player-owned traders. Open the order GUI and press Add Trade to add trade entries. Each entry defines requested and offered items. The Add Trade button remains below the configured trades, and the right scroll bar is used when the list becomes longer than the page."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:upkeep_order"
+    },
+    {
+      "content_type": "heading",
+      "text": "Food Orders",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Food Orders tell NPCs where to get food. Aim at an inventory and press Z to set the food point and side. Put the Food Order in the NPC food/order slot. NPCs without a Food Order can use a Town Hall as a food supply point if the Town Hall has food available."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:courier_npc_spawn_egg"
+    },
+    {
+      "content_type": "heading",
+      "text": "Couriers",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Couriers move items according to Routing Orders. Give the courier a Routing Order and make sure route points target inventory sides. Couriers are the foundation of the logistics system and are intended to work with warehouses, interfaces, machines, and storage blocks."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:trader_npc_spawn_egg"
+    },
+    {
+      "content_type": "heading",
+      "text": "Traders",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Player-owned traders use Trade Orders to define their trades. Faction traders use preset trade lists from their faction data. Right-click a trader to open trade interaction. Trade orders and trader GUIs are scrollable when the list is long."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:bard_npc_spawn_egg"
+    },
+    {
+      "content_type": "heading",
+      "text": "Bards",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Bards are civilian NPCs that can play custom music. The client creates an ancientwarfare_bard_music folder in the Minecraft game directory. Put music files there, then open the Bard Advanced GUI to build a track list. Tracks have names, file selections, duration, lead-in and lead-out silence, loop counts, and playback range. Nearby players hear the bard's list; leaving range stops playback."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:bard_instrument"
+    },
+    {
+      "content_type": "heading",
+      "text": "Instruments",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Bard instruments are research-crafted NPC items. They identify bard equipment and are part of the NPC item set. They are more important for NPC identity and crafting progression than for direct player combat."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:priest_npc_spawn_egg"
+    },
+    {
+      "content_type": "heading",
+      "text": "Priests",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Priests support friendly NPCs. Town Halls record friendly NPC death information, preparing resurrection behavior for priests. A priest assigned to a settlement can read Town Hall death records and restore fallen allies when the required behavior and resources are available."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:siege_engineer_npc_spawn_egg"
+    },
+    {
+      "content_type": "heading",
+      "text": "Siege Engineers",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Siege Engineers are prepared for siege machine control. They search for nearby free siege equipment and operate it against enemies once siege machines are added. The current implementation leaves the interface ready even before full siege equipment is ported."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:town_hall"
+    },
+    {
+      "content_type": "heading",
+      "text": "Town Hall",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Town Hall is a settlement support block. Friendly NPCs without Food Orders can use it as a food supply point. It also records friendly NPC death information for priest behavior. Place food inside the Town Hall and keep it near the NPCs it should support."
+    },
+    {
+      "content_type": "heading",
+      "text": "NPC Inventory and Skins",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Right-click a player-owned NPC to open its inventory. Equipment slots hold hand items and armor. Order slots hold work, routing, trade, and food orders. The Skin button opens a searchable skin selector with preview, custom-name prefixing, and Alex model selection. The Repack button returns the NPC to an item while saving current information such as tools, weapons, skin, model type, and other important data."
+    },
+    {
+      "content_type": "heading",
+      "text": "Faction NPCs",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Faction NPCs include soldiers, elite soldiers, archers, elite archers, leaders, elite leaders, civilians, priests, bards, traders, siege engineers, spellcasters, cavalry, and mounted archers. Each faction can have its own skin, overlay, equipment, health, armor, shields, and role behavior. Enemy cavalry leave their horses behind when killed; the horse remains tamed."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:faction_soldier_npc_spawn_egg"
+    },
+    {
+      "content_type": "heading",
+      "text": "Faction Combat Roles",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Faction melee soldiers fight up close, archers use ranged attacks, spellcasters act as ranged magic-like attackers without external mod dependencies, leaders are tougher command units, and elite leaders have improved health. Some faction soldiers use shields and can defend against ranged attacks."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:npc_spawner"
+    },
+    {
+      "content_type": "heading",
+      "text": "Faction Traders",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Faction traders have preset trade lists. Right-click them to open their trade GUI. They are not configured by player Trade Orders; their offers come from faction data."
+    }
+  ]
+}

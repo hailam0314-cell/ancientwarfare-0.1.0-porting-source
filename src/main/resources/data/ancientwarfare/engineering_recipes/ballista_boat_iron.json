@@ -1,0 +1,19 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:ballista_boat_iron_band_2"
+    },
+    "M": {
+      "item": "ancientwarfare:iron_core_wood"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MPM",
+    "MMM"
+  ],
+  "required_research": "naval_warfare",
+  "result": {
+    "item": "ancientwarfare:ballista_boat_iron"
+  }
+}

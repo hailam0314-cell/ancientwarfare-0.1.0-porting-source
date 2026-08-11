@@ -1,0 +1,22 @@
+{
+    "key":  {
+                "G":  {
+                          "item":  "ancientwarfare:wooden_gear"
+                      },
+                "P":  {
+                          "tag":  "minecraft:planks"
+                      },
+                "C":  {
+                          "item":  "minecraft:chest"
+                      }
+            },
+    "pattern":  [
+                    "PPP",
+                    "GCG",
+                    "PPP"
+                ],
+    "required_research":  "trade",
+    "result":  {
+                   "item":  "ancientwarfare:warehouse_interface"
+               }
+}

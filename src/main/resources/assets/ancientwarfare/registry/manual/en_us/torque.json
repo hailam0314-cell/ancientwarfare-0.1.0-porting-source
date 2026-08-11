@@ -1,0 +1,159 @@
+{
+  "type": "manual_content",
+  "lang": "en_US",
+  "category": "torque",
+  "content": [
+    {
+      "content_type": "heading",
+      "text": "Torque System",
+      "level": 1
+    },
+    {
+      "content_type": "text",
+      "text": "Torque is Ancient Warfare's native mechanical power. Generators create torque, transport blocks move it, flywheels store it, and workstations consume it as work energy. Empty-hand right-click most torque blocks to see stored power, input, output, and loss. Redstone may disable output on some controllers. Tiers are Light, Medium, and Heavy; higher tiers generally move and store more torque with better efficiency."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:hand_cranked_generator"
+    },
+    {
+      "content_type": "heading",
+      "text": "Hand Cranked Generator",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Hand Cranked Generator produces torque from player or NPC action. Right-click it with a hammer in work mode to add torque by hand. It is useful for testing small torque lines and starting early machines before automated generators are available. Connect its output side directly to a torque consumer or to a shaft."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:stirling_generator"
+    },
+    {
+      "content_type": "heading",
+      "text": "Stirling Generator",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Stirling Generator burns fuel to produce torque. Insert burnable fuel and connect the output side to a shaft, flywheel controller, or machine. Empty-hand right-click displays stored power, output, and burn time. It is the simplest automatic torque source."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:waterwheel_generator"
+    },
+    {
+      "content_type": "heading",
+      "text": "Waterwheel Generator",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Waterwheel Generator produces torque from a valid water setup. Place it where water can drive the wheel, then connect its output side to your torque line. Use empty-hand right-click to confirm whether the setup is valid and whether it is producing output."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:windmill_generator"
+    },
+    {
+      "content_type": "heading",
+      "text": "Windmill Generator",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Windmill Generator uses Windmill Blade blocks to generate torque. Build a blade structure from Windmill Blades, place the generator at the center shaft, and connect the output to a torque line. Larger valid blade structures provide better generation. This port currently uses block-based blades first; more visual polish can be added later."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:windmill_blade"
+    },
+    {
+      "content_type": "heading",
+      "text": "Windmill Blades",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Windmill Blades form the body of a windmill. They are ordinary placeable blocks until arranged into a valid windmill structure around a Windmill Generator. The generator reads the structure and produces torque when the setup is valid."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:torque_shaft_light"
+    },
+    {
+      "content_type": "heading",
+      "text": "Torque Shafts",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Torque Shafts move power in a straight line. When placed they try to choose a useful orientation based on neighboring machines. Use a hammer to change the shaft orientation if the automatic choice is not what you want. Shafts come in Light, Medium, and Heavy tiers."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:torque_junction_light"
+    },
+    {
+      "content_type": "heading",
+      "text": "Torque Junctions",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "A Torque Junction merges several input sides into one output side. Empty-hand right-click displays status. Right-click with a hammer changes the main facing. Sneak-right-click with a hammer toggles whether the clicked side is connected. This makes junctions easier to configure than the old version while preserving the input/output concept."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:torque_distributor_light"
+    },
+    {
+      "content_type": "heading",
+      "text": "Torque Distributors",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "A Torque Distributor splits one input into several output sides. Its input side is opposite its facing, and connected sides can output torque. Use empty-hand right-click for status, hammer right-click to change facing, and sneak-hammer right-click to toggle individual side connections."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:flywheel_controller_light"
+    },
+    {
+      "content_type": "heading",
+      "text": "Flywheel Controller",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Flywheel Controller connects a torque line to Flywheel Storage. It accepts input from one side and outputs from the opposite side according to its facing. Place Flywheel Storage blocks below the controller. Empty-hand right-click displays stored power, storage amount, capacity, input, output, and loss."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:flywheel_storage_light"
+    },
+    {
+      "content_type": "heading",
+      "text": "Flywheel Storage",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "Flywheel Storage blocks hold torque for a Flywheel Controller. A vertical column below the controller acts as storage; a full 3 by 3 layer can be used for larger capacity when built from the same tier. The controller reads the storage structure and balances power between input, output, and storage."
+    },
+    {
+      "content_type": "item",
+      "name": "ancientwarfare:chunk_loader_simple"
+    },
+    {
+      "content_type": "heading",
+      "text": "Simple Chunk Loader",
+      "level": 2
+    },
+    {
+      "content_type": "text",
+      "text": "The Simple Chunk Loader keeps its chunk active so nearby Ancient Warfare automation can continue to run. It is a block, not a worksite upgrade. Use it sparingly, since chunk loading can affect server performance."
+    }
+  ]
+}

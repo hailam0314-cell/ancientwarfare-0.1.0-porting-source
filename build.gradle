@@ -1,0 +1,135 @@
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'maven-publish'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+}
+
+version = mod_version
+group = mod_group_id
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+java {
+    withSourcesJar()
+}
+
+minecraft {
+    mappings channel: mapping_channel, version: mapping_version
+
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+            mods {
+                ancientwarfare {
+                    source sourceSets.main
+                }
+            }
+        }
+
+        client { property 'forge.enabledGameTestNamespaces', mod_id }
+        server { property 'forge.enabledGameTestNamespaces', mod_id; args '--nogui' }
+        gameTestServer { property 'forge.enabledGameTestNamespaces', mod_id }
+        data {
+            workingDirectory project.file('run-data')
+            args '--mod', mod_id, '--all', '--output', file('src/generated/resources/'), '--existing', file('src/main/resources/')
+        }
+    }
+}
+
+sourceSets.main.resources {
+    srcDir 'src/generated/resources'
+    exclude '**/*.bak', '**/*.bak_*', '**/*.docx'
+}
+
+repositories {
+    maven {
+        name = 'GeckoLib'
+        url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+        content {
+            includeGroupByRegex('software\\.bernie.*')
+            includeGroup('com.eliotlash.mclib')
+        }
+    }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+    implementation fg.deobf("software.bernie.geckolib:geckolib-forge-${minecraft_version}:${geckolib_version}")
+    implementation("com.eliotlash.mclib:mclib:20")
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    var replaceProperties = [
+        minecraft_version: minecraft_version,
+        minecraft_version_range: minecraft_version_range,
+        forge_version: forge_version,
+        forge_version_range: forge_version_range,
+        loader_version_range: loader_version_range,
+        mod_id: mod_id,
+        mod_name: mod_name,
+        mod_license: mod_license,
+        mod_version: mod_version,
+        mod_authors: mod_authors,
+        mod_description: mod_description
+    ]
+    inputs.properties replaceProperties
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties + [project: project]
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.named('jar', Jar).configure {
+    from('LICENSE.txt') {
+        into 'META-INF'
+        rename { "LICENSE_${mod_id}.txt" }
+    }
+    from('CREDITS.md') {
+        into 'META-INF'
+        rename { "CREDITS_${mod_id}.md" }
+    }
+    from('MODEL_NOTICE.md') {
+        into 'META-INF'
+        rename { "MODEL_NOTICE_${mod_id}.md" }
+    }
+}
+
+tasks.named('sourcesJar', Jar).configure {
+    from('LICENSE.txt')
+    from('CREDITS.md')
+    from('MODEL_NOTICE.md')
+}
+
+tasks.register('sourceReleaseZip', Zip) {
+    group = 'distribution'
+    description = 'Builds the complete corresponding source archive for public releases.'
+    archiveBaseName = mod_id
+    archiveVersion = mod_version
+    archiveClassifier = 'source'
+    destinationDirectory = layout.buildDirectory.dir('distributions')
+
+    from(projectDir) {
+        include 'src/main/java/**'
+        include 'src/main/resources/**'
+        include 'gradle/wrapper/**'
+        include 'blockbench/**'
+        include 'tools/**'
+        include 'build.gradle', 'settings.gradle', 'gradle.properties'
+        include 'gradlew', 'gradlew.bat'
+        include 'README.md', 'LICENSE.txt', 'CREDITS.md', 'MODEL_NOTICE.md', '.gitignore'
+        exclude '**/*.bak', '**/*.bak_*', '**/*.docx'
+    }
+}
+
+tasks.named('assemble').configure {
+    dependsOn tasks.named('sourceReleaseZip')
+}

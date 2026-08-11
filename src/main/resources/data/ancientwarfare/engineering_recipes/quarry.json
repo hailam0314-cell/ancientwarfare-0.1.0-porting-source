@@ -1,0 +1,28 @@
+{
+    "key":  {
+                "G":  {
+                          "item":  "ancientwarfare:iron_gear"
+                      },
+                "W":  {
+                          "item":  "minecraft:iron_pickaxe"
+                      },
+                "S":  {
+                          "item":  "ancientwarfare:iron_shaft"
+                      },
+                "C":  {
+                          "item":  "minecraft:chest"
+                      },
+                "I":  {
+                          "tag":  "forge:ingots/iron"
+                      }
+            },
+    "pattern":  [
+                    "ISI",
+                    "GWG",
+                    "ICI"
+                ],
+    "required_research":  "mining",
+    "result":  {
+                   "item":  "ancientwarfare:quarry"
+               }
+}

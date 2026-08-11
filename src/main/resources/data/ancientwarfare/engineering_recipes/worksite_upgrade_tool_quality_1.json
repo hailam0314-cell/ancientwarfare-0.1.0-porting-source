@@ -1,0 +1,22 @@
+{
+    "key":  {
+                "G":  {
+                          "item":  "ancientwarfare:iron_gear"
+                      },
+                "T":  {
+                          "item":  "minecraft:iron_pickaxe"
+                      },
+                "I":  {
+                          "tag":  "forge:ingots/iron"
+                      }
+            },
+    "pattern":  [
+                    " I ",
+                    "GTG",
+                    " I "
+                ],
+    "required_research":  "machinery",
+    "result":  {
+                   "item":  "ancientwarfare:worksite_upgrade_tool_quality_1"
+               }
+}

@@ -1,0 +1,98 @@
+package net.shadowmage.ancientwarfare.core.client;
+
+import net.minecraft.client.gui.screens.MenuScreens;
+import net.shadowmage.ancientwarfare.core.common.registry.AWCoreIds;
+import net.shadowmage.ancientwarfare.core.common.registry.AWCoreRegistryAccess;
+import net.shadowmage.ancientwarfare.core.menu.AnimalFarmBoundsMenu;
+import net.shadowmage.ancientwarfare.core.menu.AnimalFarmControlMenu;
+import net.shadowmage.ancientwarfare.core.menu.AnimalFarmMenu;
+import net.shadowmage.ancientwarfare.core.menu.AdvancedSpawnerMenu;
+import net.shadowmage.ancientwarfare.core.menu.BackpackMenu;
+import net.shadowmage.ancientwarfare.core.menu.BardMusicMenu;
+import net.shadowmage.ancientwarfare.core.menu.ChestPushcartMenu;
+import net.shadowmage.ancientwarfare.core.menu.CombatOrderMenu;
+import net.shadowmage.ancientwarfare.core.menu.CropFarmBoundsMenu;
+import net.shadowmage.ancientwarfare.core.menu.CropFarmMenu;
+import net.shadowmage.ancientwarfare.core.menu.EngineeringStationMenu;
+import net.shadowmage.ancientwarfare.core.menu.FishFarmBoundsMenu;
+import net.shadowmage.ancientwarfare.core.menu.FishFarmControlMenu;
+import net.shadowmage.ancientwarfare.core.menu.FishFarmMenu;
+import net.shadowmage.ancientwarfare.core.menu.FactionTradeMenu;
+import net.shadowmage.ancientwarfare.core.menu.FruitFarmBoundsMenu;
+import net.shadowmage.ancientwarfare.core.menu.FruitFarmMenu;
+import net.shadowmage.ancientwarfare.core.menu.ManualMenu;
+import net.shadowmage.ancientwarfare.core.menu.NpcInventoryMenu;
+import net.shadowmage.ancientwarfare.core.menu.QuarryBoundsMenu;
+import net.shadowmage.ancientwarfare.core.menu.QuarryMenu;
+import net.shadowmage.ancientwarfare.core.menu.ResearchBookMenu;
+import net.shadowmage.ancientwarfare.core.menu.ResearchStationMenu;
+import net.shadowmage.ancientwarfare.core.menu.RoutingOrderMenu;
+import net.shadowmage.ancientwarfare.core.menu.StructureContainerMenu;
+import net.shadowmage.ancientwarfare.core.menu.StructureScannerMenu;
+import net.shadowmage.ancientwarfare.core.menu.DraftingStationMenu;
+import net.shadowmage.ancientwarfare.core.menu.TreeFarmBoundsMenu;
+import net.shadowmage.ancientwarfare.core.menu.TreeFarmMenu;
+import net.shadowmage.ancientwarfare.core.menu.TradeOrderMenu;
+import net.shadowmage.ancientwarfare.core.menu.TownHallMenu;
+import net.shadowmage.ancientwarfare.core.menu.UpkeepOrderMenu;
+import net.shadowmage.ancientwarfare.core.menu.WorksiteSideConfigMenu;
+import net.shadowmage.ancientwarfare.core.menu.WorkOrderMenu;
+import net.shadowmage.ancientwarfare.core.menu.WarehouseControlMenu;
+import net.shadowmage.ancientwarfare.core.menu.WarehouseCraftingStationMenu;
+import net.shadowmage.ancientwarfare.core.menu.AutoCraftingMenu;
+import net.shadowmage.ancientwarfare.core.menu.WarehouseBoundsMenu;
+import net.shadowmage.ancientwarfare.core.menu.WarehouseInterfaceMenu;
+import net.shadowmage.ancientwarfare.core.menu.WarehouseStockViewerMenu;
+import net.shadowmage.ancientwarfare.core.menu.WarehouseStorageMenu;
+import net.shadowmage.ancientwarfare.core.menu.MailboxMenu;
+import net.shadowmage.ancientwarfare.core.client.MailboxScreen;
+
+public final class AWCoreClientScreens {
+    private AWCoreClientScreens() {}
+
+    public static void registerScreens() {
+        MenuScreens.register(AWCoreRegistryAccess.<MailboxMenu>menu(AWCoreIds.MAILBOX), MailboxScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<BackpackMenu>menu(AWCoreIds.BACKPACK), BackpackScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<ChestPushcartMenu>menu(AWCoreIds.CHEST_PUSHCART), ChestPushcartScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<ManualMenu>menu(AWCoreIds.MANUAL), ManualScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<EngineeringStationMenu>menu(AWCoreIds.ENGINEERING_STATION), EngineeringStationScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<ResearchStationMenu>menu(AWCoreIds.RESEARCH_STATION), ResearchStationScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<CropFarmMenu>menu(AWCoreIds.CROP_FARM), CropFarmScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<CropFarmBoundsMenu>menu(AWCoreIds.CROP_FARM_BOUNDS), CropFarmBoundsScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<AnimalFarmMenu>menu(AWCoreIds.ANIMAL_FARM), AnimalFarmScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<AnimalFarmBoundsMenu>menu(AWCoreIds.ANIMAL_FARM_BOUNDS), AnimalFarmBoundsScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<AnimalFarmControlMenu>menu(AWCoreIds.ANIMAL_FARM_CONTROL), AnimalFarmControlScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<TreeFarmMenu>menu(AWCoreIds.TREE_FARM), TreeFarmScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<TreeFarmBoundsMenu>menu(AWCoreIds.TREE_FARM_BOUNDS), TreeFarmBoundsScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<FishFarmMenu>menu(AWCoreIds.FISH_FARM), FishFarmScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<FishFarmBoundsMenu>menu(AWCoreIds.FISH_FARM_BOUNDS), FishFarmBoundsScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<FishFarmControlMenu>menu(AWCoreIds.FISH_FARM_CONTROL), FishFarmControlScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<FruitFarmMenu>menu(AWCoreIds.FRUIT_FARM), FruitFarmScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<FruitFarmBoundsMenu>menu(AWCoreIds.FRUIT_FARM_BOUNDS), FruitFarmBoundsScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<QuarryMenu>menu(AWCoreIds.QUARRY), QuarryScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<QuarryBoundsMenu>menu(AWCoreIds.QUARRY_BOUNDS), QuarryBoundsScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<WarehouseControlMenu>menu(AWCoreIds.WAREHOUSE_CONTROL), WarehouseControlScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<WarehouseStorageMenu>menu(AWCoreIds.WAREHOUSE_STORAGE), WarehouseStorageScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<WarehouseInterfaceMenu>menu(AWCoreIds.WAREHOUSE_INTERFACE), WarehouseInterfaceScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<WarehouseCraftingStationMenu>menu(AWCoreIds.WAREHOUSE_CRAFTING), WarehouseCraftingStationScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<AutoCraftingMenu>menu(AWCoreIds.AUTO_CRAFTING), AutoCraftingScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<WarehouseBoundsMenu>menu(AWCoreIds.WAREHOUSE_BOUNDS), WarehouseBoundsScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<WarehouseStockViewerMenu>menu(AWCoreIds.WAREHOUSE_STOCK_VIEWER), WarehouseStockViewerScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<WarehouseStockViewerMenu>menu(AWCoreIds.WAREHOUSE_STOCK_LINKER), WarehouseStockViewerScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<WorksiteSideConfigMenu>menu(AWCoreIds.WORKSITE_SIDE_CONFIG), WorksiteSideConfigScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<ResearchBookMenu>menu(AWCoreIds.RESEARCH_BOOK), ResearchBookScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<NpcInventoryMenu>menu(AWCoreIds.NPC_INVENTORY), NpcInventoryScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<BardMusicMenu>menu(AWCoreIds.BARD_MUSIC), BardMusicScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<WorkOrderMenu>menu(AWCoreIds.WORK_ORDER_MENU), WorkOrderScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<RoutingOrderMenu>menu(AWCoreIds.ROUTING_ORDER_MENU), RoutingOrderScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<TradeOrderMenu>menu(AWCoreIds.TRADE_ORDER_MENU), TradeOrderScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<FactionTradeMenu>menu(AWCoreIds.FACTION_TRADE_MENU), FactionTradeScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<UpkeepOrderMenu>menu(AWCoreIds.UPKEEP_ORDER_MENU), UpkeepOrderScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<CombatOrderMenu>menu(AWCoreIds.COMBAT_ORDER_MENU), CombatOrderScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<TownHallMenu>menu(AWCoreIds.TOWN_HALL_MENU), TownHallScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<StructureContainerMenu>menu(AWCoreIds.STRUCTURE_CONTAINER), StructureContainerScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<StructureScannerMenu>menu(AWCoreIds.STRUCTURE_SCANNER), StructureScannerScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<DraftingStationMenu>menu(AWCoreIds.DRAFTING_STATION), DraftingStationScreen::new);
+        MenuScreens.register(AWCoreRegistryAccess.<AdvancedSpawnerMenu>menu(AWCoreIds.ADVANCED_SPAWNER), AdvancedSpawnerScreen::new);
+    }
+}

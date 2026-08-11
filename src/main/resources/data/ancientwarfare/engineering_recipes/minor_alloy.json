@@ -1,0 +1,23 @@
+{
+  "key": {
+    "I": {
+      "tag": "forge:ingots/iron"
+    },
+    "G": {
+      "tag": "forge:ingots/gold"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "IGI",
+    "GRG",
+    "IGI"
+  ],
+  "required_research": "refining",
+  "result": {
+    "item": "ancientwarfare:minor_alloy",
+    "count": 2
+  }
+}

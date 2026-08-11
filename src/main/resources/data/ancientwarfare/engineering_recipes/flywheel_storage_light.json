@@ -1,0 +1,22 @@
+{
+    "key":  {
+                "S":  {
+                          "item":  "ancientwarfare:iron_shaft"
+                      },
+                "B":  {
+                          "item":  "ancientwarfare:iron_bearings"
+                      },
+                "I":  {
+                          "tag":  "forge:ingots/iron"
+                      }
+            },
+    "pattern":  [
+                    "III",
+                    "BSB",
+                    "III"
+                ],
+    "required_research":  "machinery",
+    "result":  {
+                   "item":  "ancientwarfare:flywheel_storage_light"
+               }
+}

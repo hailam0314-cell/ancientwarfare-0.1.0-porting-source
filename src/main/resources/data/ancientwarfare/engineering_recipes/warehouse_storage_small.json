@@ -1,0 +1,19 @@
+{
+    "key":  {
+                "C":  {
+                          "item":  "minecraft:chest"
+                      },
+                "P":  {
+                          "tag":  "minecraft:planks"
+                      }
+            },
+    "pattern":  [
+                    "PPP",
+                    "PCP",
+                    "PPP"
+                ],
+    "required_research":  "trade",
+    "result":  {
+                   "item":  "ancientwarfare:warehouse_storage_small"
+               }
+}

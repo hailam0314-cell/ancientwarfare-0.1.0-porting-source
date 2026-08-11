@@ -1,0 +1,19 @@
+﻿{
+    "key":  {
+                "M":  {
+                          "tag":  "minecraft:planks"
+                      },
+                "H":  {
+                          "tag":  "forge:ingots/iron"
+                      }
+            },
+    "pattern":  [
+                    "MHM",
+                    "MMM",
+                    " M "
+                ],
+    "required_research":  "leadership",
+    "result":  {
+                   "item":  "ancientwarfare:wooden_shield"
+               }
+}

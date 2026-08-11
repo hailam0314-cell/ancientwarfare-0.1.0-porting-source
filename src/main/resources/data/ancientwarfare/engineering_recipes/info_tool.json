@@ -1,0 +1,22 @@
+{
+    "key":  {
+                "S":  {
+                          "item":  "minecraft:stick"
+                      },
+                "I":  {
+                          "tag":  "forge:ingots/iron"
+                      },
+                "R":  {
+                          "item":  "minecraft:redstone"
+                      }
+            },
+    "pattern":  [
+                    " I ",
+                    " S ",
+                    " R "
+                ],
+    "required_research":  "invention",
+    "result":  {
+                   "item":  "ancientwarfare:info_tool"
+               }
+}

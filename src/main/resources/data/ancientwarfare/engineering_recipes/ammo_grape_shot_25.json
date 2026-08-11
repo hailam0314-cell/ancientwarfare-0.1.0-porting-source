@@ -1,0 +1,20 @@
+{
+  "key": {
+    "P": {
+      "item": "ancientwarfare:ammo_grape_shot_15"
+    },
+    "M": {
+      "item": "minecraft:iron_nugget"
+    }
+  },
+  "pattern": [
+    " M ",
+    "MPM",
+    " M "
+  ],
+  "required_research": "gunpowder",
+  "result": {
+    "item": "ancientwarfare:ammo_grape_shot_25",
+    "count": 4
+  }
+}

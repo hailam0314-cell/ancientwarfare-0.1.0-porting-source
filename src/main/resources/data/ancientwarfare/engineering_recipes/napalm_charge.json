@@ -1,0 +1,23 @@
+{
+  "key": {
+    "S": {
+      "item": "minecraft:slime_ball"
+    },
+    "F": {
+      "item": "ancientwarfare:flame_charge"
+    },
+    "G": {
+      "item": "minecraft:gunpowder"
+    }
+  },
+  "pattern": [
+    "SFS",
+    "FGF",
+    "SFS"
+  ],
+  "required_research": "advanced_siege_warfare",
+  "result": {
+    "item": "ancientwarfare:napalm_charge",
+    "count": 4
+  }
+}

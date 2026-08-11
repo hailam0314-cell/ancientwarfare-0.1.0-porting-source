@@ -1,0 +1,20 @@
+{
+    "key":  {
+                "W":  {
+                          "tag":  "minecraft:wool"
+                      },
+                "L":  {
+                          "item":  "minecraft:leather"
+                      }
+            },
+    "pattern":  [
+                    "LWL",
+                    "WWW",
+                    "LWL"
+                ],
+    "required_research":  "trade",
+    "result":  {
+                   "item":  "ancientwarfare:backpack",
+                   "backpack_level":  0
+               }
+}

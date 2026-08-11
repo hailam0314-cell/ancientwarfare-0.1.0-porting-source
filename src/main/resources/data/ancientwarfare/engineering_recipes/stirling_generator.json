@@ -1,0 +1,19 @@
+{
+    "key":  {
+                "G":  {
+                          "item":  "ancientwarfare:iron_gear"
+                      },
+                "I":  {
+                          "tag":  "forge:ingots/iron"
+                      }
+            },
+    "pattern":  [
+                    "III",
+                    "GGG",
+                    "IGI"
+                ],
+    "required_research":  "machinery",
+    "result":  {
+                   "item":  "ancientwarfare:stirling_generator"
+               }
+}

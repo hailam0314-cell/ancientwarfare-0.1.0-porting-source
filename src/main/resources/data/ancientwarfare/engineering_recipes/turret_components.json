@@ -1,0 +1,22 @@
+{
+  "key": {
+    "B": {
+      "item": "ancientwarfare:iron_bearings"
+    },
+    "T": {
+      "item": "ancientwarfare:treated_wood"
+    },
+    "S": {
+      "item": "ancientwarfare:iron_shaft"
+    }
+  },
+  "pattern": [
+    "BTB",
+    "TST",
+    "BTB"
+  ],
+  "required_research": "machinery",
+  "result": {
+    "item": "ancientwarfare:turret_components"
+  }
+}

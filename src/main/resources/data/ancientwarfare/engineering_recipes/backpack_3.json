@@ -1,0 +1,23 @@
+{
+    "key":  {
+                "C":  {
+                          "item":  "minecraft:chest"
+                      },
+                "L":  {
+                          "item":  "minecraft:leather"
+                      },
+                "W":  {
+                          "tag":  "minecraft:wool"
+                      }
+            },
+    "pattern":  [
+                    "LCL",
+                    "WCW",
+                    "LCL"
+                ],
+    "required_research":  "trade",
+    "result":  {
+                   "item":  "ancientwarfare:backpack",
+                   "backpack_level":  3
+               }
+}

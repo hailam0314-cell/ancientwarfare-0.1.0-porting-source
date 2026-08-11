@@ -1,0 +1,19 @@
+{
+  "key": {
+    "S": {
+      "item": "minecraft:stone"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "SLS",
+    "SSS"
+  ],
+  "required_research": "siege_warfare",
+  "result": {
+    "item": "ancientwarfare:armor_stone"
+  }
+}

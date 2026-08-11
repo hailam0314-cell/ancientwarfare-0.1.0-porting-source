@@ -1,0 +1,25 @@
+{
+  "key": {
+    "C": {
+      "item": "ancientwarfare:counter_weight_unit"
+    },
+    "T": {
+      "item": "ancientwarfare:treated_wood"
+    },
+    "A": {
+      "item": "ancientwarfare:torsion_unit"
+    },
+    "B": {
+      "item": "ancientwarfare:turret_components"
+    }
+  },
+  "pattern": [
+    " C ",
+    "TAT",
+    "BTB"
+  ],
+  "required_research": "advanced_siege_warfare",
+  "result": {
+    "item": "ancientwarfare:trebuchet_turret"
+  }
+}

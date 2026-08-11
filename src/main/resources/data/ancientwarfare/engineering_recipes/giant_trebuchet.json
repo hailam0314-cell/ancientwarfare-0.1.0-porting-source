@@ -1,0 +1,28 @@
+{
+  "key": {
+    "C": {
+      "item": "ancientwarfare:counter_weight_unit"
+    },
+    "T": {
+      "item": "ancientwarfare:iron_core_wood"
+    },
+    "A": {
+      "item": "ancientwarfare:torsion_unit"
+    },
+    "R": {
+      "item": "ancientwarfare:rough_wood"
+    },
+    "W": {
+      "item": "ancientwarfare:iron_gear"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "TAT",
+    "RWR"
+  ],
+  "required_research": "advanced_siege_warfare",
+  "result": {
+    "item": "ancientwarfare:giant_trebuchet"
+  }
+}

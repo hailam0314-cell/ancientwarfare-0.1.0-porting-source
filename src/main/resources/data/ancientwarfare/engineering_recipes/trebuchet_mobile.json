@@ -1,0 +1,28 @@
+{
+  "key": {
+    "C": {
+      "item": "ancientwarfare:counter_weight_unit"
+    },
+    "T": {
+      "item": "ancientwarfare:treated_wood"
+    },
+    "A": {
+      "item": "ancientwarfare:torsion_unit"
+    },
+    "M": {
+      "item": "ancientwarfare:mobility_unit"
+    },
+    "W": {
+      "item": "ancientwarfare:wooden_gear"
+    }
+  },
+  "pattern": [
+    " C ",
+    "TAT",
+    "MWM"
+  ],
+  "required_research": "advanced_siege_warfare",
+  "result": {
+    "item": "ancientwarfare:trebuchet_mobile"
+  }
+}

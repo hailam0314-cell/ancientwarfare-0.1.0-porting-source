@@ -1,0 +1,17 @@
+{
+  "key": {
+    "I": {
+      "item": "ancientwarfare:rough_iron"
+    }
+  },
+  "pattern": [
+    "III",
+    "I I",
+    "III"
+  ],
+  "required_research": "gunpowder",
+  "result": {
+    "item": "ancientwarfare:iron_casing",
+    "count": 4
+  }
+}

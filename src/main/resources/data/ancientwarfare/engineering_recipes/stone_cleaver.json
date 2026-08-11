@@ -1,0 +1,19 @@
+﻿{
+    "key":  {
+                "S":  {
+                          "item":  "minecraft:stick"
+                      },
+                "M":  {
+                          "tag":  "minecraft:stone_tool_materials"
+                      }
+            },
+    "pattern":  [
+                    "MM ",
+                    "MS ",
+                    " S "
+                ],
+    "required_research":  "leadership",
+    "result":  {
+                   "item":  "ancientwarfare:stone_cleaver"
+               }
+}

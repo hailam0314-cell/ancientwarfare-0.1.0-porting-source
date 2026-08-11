@@ -1,0 +1,20 @@
+{
+  "key": {
+    "N": {
+      "item": "ancientwarfare:napalm_charge"
+    },
+    "C": {
+      "item": "ancientwarfare:clay_casing"
+    }
+  },
+  "pattern": [
+    " N ",
+    "NCN",
+    " N "
+  ],
+  "required_research": "advanced_siege_warfare",
+  "result": {
+    "item": "ancientwarfare:ammo_napalm_shot_10",
+    "count": 4
+  }
+}

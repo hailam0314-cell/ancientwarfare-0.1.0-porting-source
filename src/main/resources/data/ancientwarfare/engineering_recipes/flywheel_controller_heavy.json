@@ -1,0 +1,25 @@
+{
+    "key":  {
+                "G":  {
+                          "item":  "ancientwarfare:steel_gear"
+                      },
+                "S":  {
+                          "item":  "ancientwarfare:steel_ingot"
+                      },
+                "D":  {
+                          "item":  "minecraft:diamond"
+                      },
+                "B":  {
+                          "item":  "ancientwarfare:steel_bearings"
+                      }
+            },
+    "pattern":  [
+                    "GDG",
+                    "BSB",
+                    "GDG"
+                ],
+    "required_research":  "mass_production",
+    "result":  {
+                   "item":  "ancientwarfare:flywheel_controller_heavy"
+               }
+}

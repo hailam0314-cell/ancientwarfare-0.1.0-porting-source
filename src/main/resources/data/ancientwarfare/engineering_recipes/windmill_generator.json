@@ -1,0 +1,25 @@
+{
+    "key":  {
+                "G":  {
+                          "item":  "ancientwarfare:iron_gear"
+                      },
+                "W":  {
+                          "item":  "minecraft:white_wool"
+                      },
+                "S":  {
+                          "item":  "ancientwarfare:iron_shaft"
+                      },
+                "B":  {
+                          "item":  "ancientwarfare:iron_bearings"
+                      }
+            },
+    "pattern":  [
+                    "WWW",
+                    "BSB",
+                    "GGG"
+                ],
+    "required_research":  "machinery",
+    "result":  {
+                   "item":  "ancientwarfare:windmill_generator"
+               }
+}
